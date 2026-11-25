@@ -1,4 +1,71 @@
 {
-  "date": "2026-11-24",
-  "items": []
+  "date": "2026-11-25",
+  "items": [
+    {
+      "source": "ARA",
+      "title": "“Els incendis d’ara són com un tràiler de la pel·lícula del futur”",
+      "excerpt": "El catedràtic d’enginyeria forestal i canvi global de la Universitat de Lleida (UdL) Víctor Resco de Dios (Barakaldo, 1979) ha estat recentment nomenat membre de la Reial Acadèmia de Ciències Exactes, Físiques i Naturals d’Espanya (RAC), fundada el 1847. És el primer professor de la UdL a accedir-hi.",
+      "url": "https://www.ara.cat/terresdelleida/incendis-d-ara-son-trailer-pel-licula-futur_128_5907838.html",
+      "published": "2026-11-25T00:59:18+01:00",
+      "category": "Actualitat",
+      "image": "https://static1.ara.cat/clip/c1be1798-79e5-4800-b71b-26a0559cdf77_source-aspect-ratio_default_0.jpg",
+      "tone": "bad",
+      "priority": "3 · Altres notícies"
+    },
+    {
+      "source": "ARA",
+      "title": "“Com si estiguéssim al menjador de casa”",
+      "excerpt": "No revelaré cap secret d’estat si afirmo que els vespreigs com a tendència d’oci estan plenament consolidats. L’oferta de locals que programen sessions de DJ o de música en directe les tardes del cap de setmana és cada vegada més generosa. Si bé és cert que es tracta d’un fenomen intergeneracional a l’alça, la franja d’edat que està a les portes de neguitejar-se per si, segons qui formi govern després de les pròximes eleccions generals, s’estipula reduir dràsticament les pensions, és la més predominant.",
+      "url": "https://www.ara.cat/terresdelleida/estiguessim-menjador-casa_129_5920259.html",
+      "published": "2026-11-25T00:59:20+01:00",
+      "category": "Actualitat",
+      "image": null,
+      "tone": "other",
+      "priority": "3 · Altres notícies"
+    },
+    {
+      "source": "ARA",
+      "title": "Les dones no arriben ni al 5% dels consells rectors de les cooperatives agràries de Lleida",
+      "excerpt": "Investiguen, sembren, cullen, munyen, alimenten el bestiar, envasen o porten els comptes. Però quan arriba l’hora de decidir, gairebé no seuen a la taula. A les cooperatives agràries lleidatanes, les dones són una de cada cinc sòcies productores i només representen el 4,81% dels membres dels consells rectors. A la presidència n’hi ha una en tota la demarcació.",
+      "url": "https://www.ara.cat/terresdelleida/dones-no-arriben-5-dels-consells-rectors-cooperatives-agraries-lleida_1_5915616.html",
+      "published": "2026-11-25T00:59:19+01:00",
+      "category": "Actualitat",
+      "image": "https://static1.ara.cat/clip/b4963b1c-5696-480b-8c99-d59e5fa2f169_source-aspect-ratio_default_0_x2439y1561.jpg",
+      "tone": "other",
+      "priority": "3 · Altres notícies"
+    },
+    {
+      "source": "ARA",
+      "title": "Llibreria local, editorial nacional",
+      "excerpt": "La llibreria La Fatal de Lleida va obrir el 2021 i des d’aleshores s’ha convertit en una referència de la comunitat lectora de la capital del Segrià. Tres anys més tard, els germans Jordi i Ramon Souto, els seus impulsors, van fer pública la intenció de posar en marxa un segell que publicaria tant en català com en castellà: Eclecta.",
+      "url": "https://www.ara.cat/terresdelleida/llibreria-local-editorial-nacional_130_5915823.html",
+      "published": "2026-11-25T00:59:19+01:00",
+      "category": "Actualitat",
+      "image": "https://static1.ara.cat/clip/6f87af4a-54f6-4616-815f-928b7d935272_source-aspect-ratio_default_0_x3070y1223.jpg",
+      "tone": "other",
+      "priority": "3 · Altres notícies"
+    },
+    {
+      "source": "VilaWeb",
+      "title": "À Punt: el debat desganat que ningú no volia fer",
+      "excerpt": "Els mitjans públics valencians han fet un debat entre candidats del PP, PSPV, Vox i Compromís Front Valencià",
+      "url": "https://www.vilaweb.cat/noticies/a-punt-el-debat-desganat-que-ningu-no-volia-fer/",
+      "published": "2026-11-25T00:43:24+01:00",
+      "category": "País Valencià",
+      "image": null,
+      "tone": "other",
+      "priority": "3 · Altres notícies"
+    },
+    {
+      "source": "ARA",
+      "title": "Guia del partit Sabah-Barça de Champions: horari, on veure’l i alineacions",
+      "excerpt": "El Barça afronta aquest dimecres la cinquena jornada de la fase de Lliga de Campions contra el Sabah FK. Els blaugranes arriben al duel amb nou punts de dotze possibles i amb l’objectiu de mantenir-se entre els vuit primers de la classificació. El partit també posarà a prova la capacitat de l’equip per gestionar un desplaçament de gairebé 4.000 quilòmetres, el més llarg del Barça en la història de la competició.",
+      "url": "https://www.ara.cat/esports/barca/sabah-barca-champions-2026-2027_1_5921192.html",
+      "published": "2026-11-25T00:05:37+01:00",
+      "category": "Actualitat",
+      "image": "https://static1.ara.cat/clip/56111270-226a-4091-8a83-5af960158ef4_16-9-aspect-ratio_default_0_x2447y436.jpg",
+      "tone": "other",
+      "priority": "3 · Altres notícies"
+    }
+  ]
 }

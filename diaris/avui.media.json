@@ -1,1 +1,59 @@
-{"version": 3, "pages": []}
+{
+  "version": 3,
+  "pages": [
+    {
+      "page": 2,
+      "title": "“Els incendis d’ara són com un tràiler de la pel·lícula del futur”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/terresdelleida/incendis-d-ara-son-trailer-pel-licula-futur_128_5907838.html",
+      "published": "2026-11-25T00:59:18+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad"
+    },
+    {
+      "page": 3,
+      "title": "“Com si estiguéssim al menjador de casa”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/terresdelleida/estiguessim-menjador-casa_129_5920259.html",
+      "published": "2026-11-25T00:59:20+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 4,
+      "title": "Les dones no arriben ni al 5% dels consells rectors de les cooperatives agràries de Lleida",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/terresdelleida/dones-no-arriben-5-dels-consells-rectors-cooperatives-agraries-lleida_1_5915616.html",
+      "published": "2026-11-25T00:59:19+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 5,
+      "title": "Llibreria local, editorial nacional",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/terresdelleida/llibreria-local-editorial-nacional_130_5915823.html",
+      "published": "2026-11-25T00:59:19+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 6,
+      "title": "À Punt: el debat desganat que ningú no volia fer",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/a-punt-el-debat-desganat-que-ningu-no-volia-fer/",
+      "published": "2026-11-25T00:43:24+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 7,
+      "title": "Guia del partit Sabah-Barça de Champions: horari, on veure’l i alineacions",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/barca/sabah-barca-champions-2026-2027_1_5921192.html",
+      "published": "2026-11-25T00:05:37+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    }
+  ]
+}
