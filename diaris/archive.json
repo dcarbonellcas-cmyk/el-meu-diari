@@ -1,6 +1,21 @@
 {
   "editions": [
     {
+      "date": "2026-11-26",
+      "updatedAt": "2026-11-26T01:09:23.250969+01:00",
+      "pdf": "diaris/arxiu/2026-11-26/01-09-23-250969.pdf",
+      "count": 4,
+      "sources": [
+        "3CatInfo",
+        "VilaWeb",
+        "ARA",
+        "betevé",
+        "3CatInfo · El temps"
+      ],
+      "unavailableSources": [],
+      "fingerprint": "dba92e998833890f8cc8df7f0367906ff3c3a7143d9c7ead49adf45bc3c7b6dc"
+    },
+    {
       "date": "2026-11-25",
       "updatedAt": "2026-11-25T01:33:28.626619+01:00",
       "pdf": "diaris/arxiu/2026-11-25/01-33-28-626619.pdf",
