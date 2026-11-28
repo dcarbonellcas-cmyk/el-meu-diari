@@ -1,5 +1,21 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T00:59:30.613645+01:00",
-  "forecast": null
+  "updatedAt": "2026-11-28T23:27:23.706924+01:00",
+  "forecast": {
+    "source": "3CatInfo · El temps",
+    "title": "La previsió del diumenge 29N: cel mig ennuvolat i ambient fred",
+    "excerpt": "La jornada electoral no tindrà cap adversitat meteorològica, tret de precipitacions febles de tarda al nord del Pirineu",
+    "url": "https://www.3cat.cat/3catinfo/la-previsio-del-diumenge-29n-cel-mig-ennuvolat-i-ambient-fred/noticia/3442531/",
+    "published": "2026-11-28T10:26:57+01:00",
+    "updated": "2026-11-28T19:03:43+01:00",
+    "category": "El temps",
+    "image": "https://img.3cat.cat/multimedia/jpg/7/2/1795889005327.jpg",
+    "video": {
+      "url": "https://www.3cat.cat/3cat/video/6439307/embed/",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-del-diumenge-29n-cel-mig-ennuvolat-i-ambient-fred/noticia/3442531/"
+    },
+    "tone": "other",
+    "priority": "2 · Important"
+  }
 }
