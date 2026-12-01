@@ -1,0 +1,208 @@
+{
+  "version": 3,
+  "pages": [
+    {
+      "page": 2,
+      "title": "El Suprem revisa l'absolució de Dani Alves en el judici per violació: possibles escenaris",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-suprem-revisa-labsolucio-de-dani-alves-en-el-judici-per-violacio-possibles-escenaris/noticia/3442850/",
+      "published": "2026-12-01T06:59:35+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad"
+    },
+    {
+      "page": 3,
+      "title": "El Suprem espanyol revisa avui la sentència que va absoldre Dani Alves d’agressió sexual",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/el-suprem-espanyol-revisa-avui-la-sentencia-que-va-absoldre-dani-alves-dagressio-sexual/",
+      "published": "2026-12-01T01:50:57+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad"
+    },
+    {
+      "page": 4,
+      "title": "Dispositiu policial contra el crim organitzat i el tràfic de drogues amb mil agents desplegats",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/dispositiu-policial-contra-narcotrafic-crim-organitzat-barcelona-mil-agents/",
+      "published": "2026-12-01T07:32:58+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 5,
+      "title": "La previsió de dimarts: primer dia de desembre amb més núvols que sol",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dimarts-molt-semblant-a-dilluns/noticia/3442881/",
+      "published": "2026-11-30T19:07:20+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6439728/embed/",
+        "source": "3CatInfo · El temps",
+        "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dimarts-molt-semblant-a-dilluns/noticia/3442881/"
+      }
+    },
+    {
+      "page": 6,
+      "title": "Què han votat als barris més rics i als més pobres a les eleccions generals?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/eleccions-generals/han-votat-als-barris-mes-rics-als-mes-pobres_1_5929048.html",
+      "published": "2026-12-01T07:00:13+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 7,
+      "title": "El Tribunal Suprem afronta la decisió final sobre el cas Dani Alves",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/violencia-masclista/tribunal-suprem-afronta-decisio-final-cas-dani-alves_1_5928668.html",
+      "published": "2026-12-01T07:00:12+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 8,
+      "title": "Qui és qui al nou Congrés? Els diputats catalans que han estat escollits el 29N",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/qui-es-qui-al-nou-congres-els-diputats-catalans-que-han-estat-escollits-el-29n/noticia/3442896/",
+      "published": "2026-12-01T06:56:23+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 9,
+      "title": "Un miler d’agents efectuen un dispositiu policial contra el narcotràfic a Barcelona i la seva àrea metropolitana",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/successos/narcotrafic-drogues-barcelona-area-metropolitana-dispositiu-policial_1_5929193.html",
+      "published": "2026-12-01T07:29:45+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 10,
+      "title": "Com sorgeix el feixisme? Doncs sense que ens n’adonem",
+      "source": "ARA",
+      "articleUrl": "https://llegim.ara.cat/critiques-literaries/sorgeix-feixisme-doncs-n-adonem_1_5922621.html",
+      "published": "2026-12-01T07:15:24+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 11,
+      "title": "Els vapejadors no podran tenir aromes ni sabors: quins canvis preveu la norma que entra en vigor",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/els-vapejadors-no-podran-tenir-aromes-ni-sabors-quins-canvis-preveu-la-norma-que-entra-en-vigor/noticia/3442891/",
+      "published": "2026-12-01T07:01:55+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 12,
+      "title": "El diagnòstic tardà del VIH accelera l'envelliment cel·lular",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-diagnostic-tarda-del-vih-accelera-lenvelliment-cellular/noticia/3442912/",
+      "published": "2026-12-01T07:00:50+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 13,
+      "title": "Com queda el PSOE després de la dimissió de Sánchez?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/eleccions-generals/queda-psoe-despres-dimissio-sanchez_1_5928768.html",
+      "published": "2026-12-01T07:00:13+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 14,
+      "title": "No sabrem mai la veritat del cas Pujol",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/no-sabrem-mai-veritat-cas-pujol_129_5928977.html",
+      "published": "2026-12-01T07:00:13+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 15,
+      "title": "El cuiner que ha obert una botiga al rovell de l’ou de Sitges per vendre el plat més famós del restaurant que va tancar…",
+      "source": "ARA",
+      "articleUrl": "https://mengem.ara.cat/xefs/cuiner-obert-botiga-rovell-l-ou-sitges-vendre-plat-mes-famos-restaurant-tancar-2007_1_5928326.html",
+      "published": "2026-12-01T07:00:12+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 16,
+      "title": "Alhora ha fet perdre escons a Junts o ERC?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/eleccions-generals/alhora-fet-perdre-escons-junts-erc_1_5928499.html",
+      "published": "2026-12-01T07:00:11+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 17,
+      "title": "Escudella, la recepta de l’Ada Parellada",
+      "source": "ARA",
+      "articleUrl": "https://mengem.ara.cat/receptes/escudella-recepta-l-ada-parellada_1_5923716.html",
+      "published": "2026-12-01T07:00:10+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 18,
+      "title": "Dependència i discapacitat: quins canvis hi haurà en els tràmits i els reconeixements?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/emergencia-social/dependencia-discapacitat-quins-canvis-hi-haura-tramits-reconeixements_1_5927076.html",
+      "published": "2026-12-01T07:00:10+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 19,
+      "title": "El ‘kit’ gratuït que alerta els joves d’una infecció sexual",
+      "source": "ARA",
+      "articleUrl": "https://criatures.ara.cat/criatures/kit-gratuit-alerta-joves-d-infeccio-sexual_1_5923699.html",
+      "published": "2026-12-01T07:00:07+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 20,
+      "title": "L’herència del VIH: com el virus més temut va canviar la medicina",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/ciencia-medi-ambient/biomedicina/l-herencia-vih-virus-mes-temut-canviar-medicina_130_5920948.html",
+      "published": "2026-12-01T07:00:07+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 21,
+      "title": "Uniformar les nenes o educar les dones?",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/uniformar-nenes-educar-dones_129_5920116.html",
+      "published": "2026-12-01T07:00:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 22,
+      "title": "Feijóo reuneix la cúpula del PP, amb Aznar i Rajoy, per començar la \"reconstrucció\"",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/feijoo-reuneix-la-cupula-del-pp-amb-aznar-i-rajoy-per-comencar-la-reconstruccio/noticia/3442945/",
+      "published": "2026-12-01T06:55:09+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 23,
+      "title": "Les infeccions per VIH continuen a la baixa i els diagnòstics de sida cauen en picat a Barcelona",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/menys-diagnostics-vih-sida-2025/",
+      "published": "2026-12-01T06:00:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    }
+  ]
+}
