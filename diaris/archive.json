@@ -1,6 +1,21 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-02T14:46:42.445109+01:00",
+      "pdf": "diaris/arxiu/2026-12-02/14-46-42-445109.pdf",
+      "count": 87,
+      "sources": [
+        "3CatInfo",
+        "VilaWeb",
+        "ARA",
+        "betevé",
+        "3CatInfo · El temps"
+      ],
+      "unavailableSources": [],
+      "fingerprint": "2c895a6db09a0d990c1d11c4864f0fa8603f7d01b89b11a21e1e606a0a18b406"
+    },
+    {
       "date": "2026-12-01",
       "updatedAt": "2026-12-01T07:41:03.928053+01:00",
       "pdf": "diaris/arxiu/2026-12-01/07-41-03-928053.pdf",
