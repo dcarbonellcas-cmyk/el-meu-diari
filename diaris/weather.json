@@ -1,5 +1,21 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T00:07:16.941071+01:00",
-  "forecast": null
+  "updatedAt": "2026-12-05T23:40:39.521374+01:00",
+  "forecast": {
+    "source": "3CatInfo · El temps",
+    "title": "La previsió de diumenge: dels núvols al sol, amb algun xàfec matinal al sud",
+    "excerpt": "També veurem bancs de boira o núvols baixos residuals",
+    "url": "https://www.3cat.cat/3catinfo/la-previsio-de-diumenge-dels-nuvols-al-sol-amb-algun-xafec-matinal-al-sud/noticia/3443846/",
+    "published": "2026-12-05T09:45:24+01:00",
+    "updated": "2026-12-05T22:45:10+01:00",
+    "category": "El temps",
+    "image": "https://img.3cat.cat/multimedia/jpg/9/9/1796506949799.jpg",
+    "video": {
+      "url": "https://www.3cat.cat/3cat/video/6440818/embed/",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-diumenge-dels-nuvols-al-sol-amb-algun-xafec-matinal-al-sud/noticia/3443846/"
+    },
+    "tone": "other",
+    "priority": "2 · Important"
+  }
 }
