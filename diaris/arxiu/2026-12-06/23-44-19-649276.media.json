@@ -1,0 +1,891 @@
+{
+  "version": 3,
+  "pages": [
+    {
+      "page": 2,
+      "title": "Eisenkot, el nou primer ministre “mizrahim” que va perdre un fill a la guerra de Gaza",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/eisenkot-el-nou-primer-ministre-mizrahim-que-va-perdre-un-fill-a-la-guerra-de-gaza/",
+      "published": "2026-12-06T23:41:58+01:00",
+      "priority": "1 · Urgent",
+      "tone": "bad"
+    },
+    {
+      "page": 3,
+      "title": "Mor als 48 anys Marlyne Barrett, actriu de \"Chicago Med\" i \"The Wire\"",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/mor-als-48-anys-marlyne-barrett-actriu-de-chicago-med-i-the-wire/noticia/3443962/",
+      "published": "2026-12-06T15:04:01+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad"
+    },
+    {
+      "page": 4,
+      "title": "La previsió de dilluns: tornen la calma i el temps de sol i boira persistent",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dilluns-tornen-la-calma-i-el-temps-de-sol-i-boira-persistent/noticia/3443856/",
+      "published": "2026-12-06T09:58:07+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6440923/embed/",
+        "source": "3CatInfo · El temps",
+        "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dilluns-tornen-la-calma-i-el-temps-de-sol-i-boira-persistent/noticia/3443856/"
+      }
+    },
+    {
+      "page": 5,
+      "title": "Vox confirma que investirà Feijóo encara que no hi hagi acord de govern: com estan les negociacions",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/vox-confirma-que-investira-feijoo-encara-que-no-hi-hagi-acord-de-govern-com-estan-les-negociacions/noticia/3443977/",
+      "published": "2026-12-06T21:15:08+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6440902/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/vox-confirma-que-investira-feijoo-encara-que-no-hi-hagi-acord-de-govern-com-estan-les-negociacions/noticia/3443977/"
+      }
+    },
+    {
+      "page": 6,
+      "title": "La formació d’un govern revengista",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/formacio-govern-revengista_129_5933763.html",
+      "published": "2026-12-06T21:00:10+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 7,
+      "title": "Eisenkot anuncia un nou govern per posar fi a l’era de Netanyahu",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/proxim-orient/eisenkot-anuncia-nou-govern-posar-l-netanyahu_1_5935165.html",
+      "published": "2026-12-06T20:30:26+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6440856/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/eisenkot-negocia-a-contrarellotge-amb-els-ultraortodoxos-per-formar-un-govern-abans-de-la-mitjanit/noticia/3443954/"
+      }
+    },
+    {
+      "page": 8,
+      "title": "Eisenkot anuncia que ha aconseguit de formar govern a Israel per fer fora Netanyahu",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/eisenkot-anuncia-aconseguit-formar-govern-israel-fer-fora-netanyahu/",
+      "published": "2026-12-06T20:25:05+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 9,
+      "title": "Parlament 1932, 2026 i…",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/parlament-1932-2026_129_5935144.html",
+      "published": "2026-12-06T18:25:26+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 10,
+      "title": "Eisenkot anuncia que està en disposició de formar govern i posar fi a l'era Netanyahu",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/eisenkot-negocia-a-contrarellotge-amb-els-ultraortodoxos-per-formar-un-govern-abans-de-la-mitjanit/noticia/3443954/",
+      "published": "2026-12-06T17:02:52+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6440856/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/eisenkot-negocia-a-contrarellotge-amb-els-ultraortodoxos-per-formar-un-govern-abans-de-la-mitjanit/noticia/3443954/"
+      }
+    },
+    {
+      "page": 11,
+      "title": "Opositar a mosso d’esquadra: com es preparen els futurs agents per accedir al cos?",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/preparacio-academia-oposicions-mosso-esquadra/",
+      "published": "2026-12-06T15:50:10+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 12,
+      "title": "El TC, l’únic fre progressista a un govern PP-Vox",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/tc-l-unic-fre-progressista-govern-pp-vox_1_5933492.html",
+      "published": "2026-12-06T13:00:26+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 13,
+      "title": "Sánchez promet una transició exemplar després de la victòria del PP i Vox",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/sanchez-promet-transicio-exemplar-despres-victoria-pp-vox/",
+      "published": "2026-12-06T12:34:09+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 14,
+      "title": "El Parlament recupera l'escut de Catalunya retirat pel franquisme com a \"metàfora\" per a la nova etapa",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-parlament-restitueix-un-escut-de-catalunya-retirat-pel-franquisme-don-ve-i-on-sera/noticia/3443931/",
+      "published": "2026-12-06T11:30:14+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 15,
+      "title": "Desmenteixen que Macron cobri un sobresou d’Andorra com a copríncep",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/desmenteixen-que-macron-cobri-un-sobresou-dandorra-com-a-coprincep/",
+      "published": "2026-12-06T23:23:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 16,
+      "title": "Portu es fa un nom en la victòria del Girona",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/girona-fc/portu-nom-victoria-girona_1_5935460.html",
+      "published": "2026-12-06T22:57:41+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 17,
+      "title": "betevé esports",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/beteve-esports/beteve-esports-87/",
+      "published": "2026-12-06T22:07:52+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 18,
+      "title": "El repte amb Romane Salvador, portera de l’Espanyol: quina jugadora de l’equip li agradaria ser?",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/el-repte-amb-romane-salvador-portera-de-lespanyol-quina-jugadora-de-lequip-li-agradaria-ser/",
+      "published": "2026-12-06T22:07:30+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 19,
+      "title": "Romane Salvador, portera de l’Espanyol: “No em poso nerviosa contra el Barça”",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/romane-salvador-portera-espanyol-barca/",
+      "published": "2026-12-06T21:54:21+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 20,
+      "title": "Abascal i la patronal: ens falta gent?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/abascal-patronal-falta-gent_129_5933407.html",
+      "published": "2026-12-06T21:00:09+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 21,
+      "title": "El retorn altruista de les grans fortunes",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/retorn-altruista-grans-fortunes_129_5913216.html",
+      "published": "2026-12-06T21:00:09+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 22,
+      "title": "El moment de l’autocrítica",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/moment-l-autocritica_129_5931945.html",
+      "published": "2026-12-06T21:00:07+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 23,
+      "title": "betevé notícies vespre",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/btv-noticies-vespre/beteve-noticies-vespre-470/",
+      "published": "2026-12-06T20:53:35+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 24,
+      "title": "Això no hi ha qui ho aturi",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/aixo-no-hi-ho-aturi_129_5935280.html",
+      "published": "2026-12-06T20:21:15+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 25,
+      "title": "Un centenar de caganers protesten a Ripoll",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/centenar-caganers-protesten-ripoll_1_5935374.html",
+      "published": "2026-12-06T20:18:54+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 26,
+      "title": "Més immigrants per fer més pisos",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/editorial/mes-immigrants-mes-pisos_129_5934980.html",
+      "published": "2026-12-06T20:10:35+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 27,
+      "title": "El sisè dit de Guifré el Pilós",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/media/sise-dit-guifre-pilos_129_5935273.html",
+      "published": "2026-12-06T20:10:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 28,
+      "title": "La contracrònica d’una Muntanyesa líder a la Tercera RFEF: la millor afició de la categoria",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/muntanyesa-lider-tercera-rfef-millor-aficio-categoria/",
+      "published": "2026-12-06T20:09:12+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 29,
+      "title": "La Junta Electoral de Melilla desestima les reclamacions del PP i Vox per presumptes irregularitats",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/junta-electoral-melilla-refusa-reclamacions-pp-vox-suposades-anomalies/",
+      "published": "2026-12-06T19:49:25+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 30,
+      "title": "Èxit de públic al primer Panettone Fest: “Tot i ser italià, ja el sentim com nostre”",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/estils-de-vida/panettone-fest-pastisseries-estacio-franca/",
+      "published": "2026-12-06T19:45:11+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 31,
+      "title": "Una illa paradisíaca amb sol, platges i massa gossos",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/africa/illa-paradisiaca-sol-platges-massa-gossos_1_5923655.html",
+      "published": "2026-12-06T19:39:40+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 32,
+      "title": "Escriu el teu nom i descobreix-lo dibuixat amb paisatges de Catalunya",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/medi-ambient/nom-alfabet-paisatges-catalunya/",
+      "published": "2026-12-06T19:39:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 33,
+      "title": "L’AELC acusa l’Ajuntament de Barcelona de “minoritzar i discriminar” el català amb la beca Narrar Barcelona",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/aelc-acusa-ajuntament-barcelona-minoritzar-discriminar-catala-beca-narrar-barcelona/",
+      "published": "2026-12-06T19:38:59+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 34,
+      "title": "De fit a fit",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/vinyetes/fit-fit-07-12-2026_134_5933914.html",
+      "published": "2026-12-06T19:05:24+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 35,
+      "title": "L’anticicló ens continuarà portant sol, boires denses i fred",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/previsions/anticiclo-continuara-abracant-sol-boires-fred_1_5935120.html",
+      "published": "2026-12-06T19:00:20+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 36,
+      "title": "“Un poder judicial centralitzat fa molt difícil que ens puguem defensar dels atacs contra la llengua”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/llengua/judicial-centralitzat-dificil-puguem-defensar-dels-atacs-llengua_128_5920387.html",
+      "published": "2026-12-06T19:00:19+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 37,
+      "title": "La diputada de Podem per Esquerra que desperta recels a Podem i a Esquerra",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/eleccions-generals/diputada-esquerra-desperta-recels-esquerra_1_5933663.html",
+      "published": "2026-12-06T19:00:19+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 38,
+      "title": "El forat negre de l’esvoranc de la L9: cinc mesos sense aclarir-ne les causes",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/barcelona/forat-negre-l-esvoranc-l9-cinc-mesos-aclarir-ne-causes_1_5933567.html",
+      "published": "2026-12-06T19:00:19+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 39,
+      "title": "Marta Ardite: “Ser creatiu és una manera d’entendre la vida”",
+      "source": "ARA",
+      "articleUrl": "https://llegim.ara.cat/actualitat/marta-ardite-creatiu-manera-d-entendre-vida_1_5930526.html",
+      "published": "2026-12-06T19:00:18+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 40,
+      "title": "Els immigrants pràcticament doblen el seu pes en la construcció des del 2012: són “fonamentals”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/immobiliari/immigrants-practicament-doblen-pes-construccio-des-2012-son-fonamentals_1_5933109.html",
+      "published": "2026-12-06T19:00:18+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 41,
+      "title": "Feijóo té un objectiu: capgirar com un mitjó la política exterior de Sánchez",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/eleccions-generals/feijoo-objectiu-capgirar-mitjo-politica-exterior-sanchez_1_5933329.html",
+      "published": "2026-12-06T19:00:18+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 42,
+      "title": "El PSC té un problema",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/psc-problema_129_5933990.html",
+      "published": "2026-12-06T19:00:18+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 43,
+      "title": "A la contra",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/vinyetes/ferreres-07-12-2026_134_5933534.html",
+      "published": "2026-12-06T19:00:15+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 44,
+      "title": "Victòria balsàmica per a l’Europa, que torna d’Antequera amb tres punts importantíssims",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/victoria-balsamica-europa-antequera/",
+      "published": "2026-12-06T18:59:59+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 45,
+      "title": "Tornen a detenir el conegut narco Sito Miñanco en una macrooperació a Galícia",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/tornen-a-detenir-el-conegut-narco-sito-minanco-en-una-macrooperacio-a-galicia/noticia/3443982/",
+      "published": "2026-12-06T18:59:21+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6440906/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/tornen-a-detenir-el-conegut-narco-sito-minanco-en-una-macrooperacio-a-galicia/noticia/3443982/"
+      }
+    },
+    {
+      "page": 46,
+      "title": "El Madrid empata contra l'Athletic i s'allunya a vuit punts del Barça (1-1)",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/en-directe-athletic-club-reial-madrid-prova-de-nivell-a-san-mames/noticia/3443811/",
+      "published": "2026-12-06T18:28:59+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 47,
+      "title": "La derogació dels topalls al lloguer podria encarir els preus a Barcelona, segons els experts",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/economia/derogacio-topalls-lloguer-encarir-preus-experts/",
+      "published": "2026-12-06T18:28:33+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 48,
+      "title": "Detenen Sito Miñanco en una macrooperació contra el narcotràfic a Galícia",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/detenen-sito-minanco-macrooperacio-contra-narcotrafic-galicia/",
+      "published": "2026-12-06T18:26:40+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 49,
+      "title": "La família de la Bruna i la llei de cures pal·liatives pediàtriques: \"T'ajuda molt a transitar pel camí\"",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-familia-de-la-bruna-i-la-llei-de-cures-palliatives-pediatriques-tajuda-molt-a-transitar-pel-cami/noticia/3443950/",
+      "published": "2026-12-06T18:19:30+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6440909/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/la-familia-de-la-bruna-i-la-llei-de-cures-palliatives-pediatriques-tajuda-molt-a-transitar-pel-cami/noticia/3443950/"
+      }
+    },
+    {
+      "page": 50,
+      "title": "El Madrid es torna a deixar punts i el Barça s’allunya",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/futbol/madrid-torna-deixar-punts-barca-s-allunya_1_5935166.html",
+      "published": "2026-12-06T18:13:11+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 51,
+      "title": "Detingut el narcotraficant Sito Miñanco en una operació on s’han confiscat cinc tones de cocaïna",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/successos/detingut-narcotraficant-sito-minanco-introduir-tones-cocaina-galicia_1_5935162.html",
+      "published": "2026-12-06T18:12:02+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 52,
+      "title": "Fred d’hivern, roba gruixuda i cel esplèndid dilluns, 7 de desembre: sense pluja a la vista",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/medi-ambient/temps-barcelona-dilluns-7-desembre-fred-hivern-cel-esplendid/",
+      "published": "2026-12-06T18:06:22+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 53,
+      "title": "“Hi havia gent que visitava la fundació i preguntava: «Puc comprar un ‘monito’?»”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/ciencia-medi-ambient/hi-havia-gent-visitava-fundacio-preguntava-comprar-monito_128_5933560.html",
+      "published": "2026-12-06T18:00:22+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 54,
+      "title": "Un ‘true crime’ del plistocè",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/true-crime-plistoce_129_5929377.html",
+      "published": "2026-12-06T18:00:21+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 55,
+      "title": "Què compres quan compres una safata de peix de supermercat?",
+      "source": "ARA",
+      "articleUrl": "https://mengem.ara.cat/salut_i_nutricio/compres-compres-safata-peix-supermercat_1_5915071.html",
+      "published": "2026-12-06T18:00:21+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 56,
+      "title": "Entitats culturals i organitzacions socials viuen un rècord de nous afiliats després del 29N",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/entitats-culturals-i-organitzacions-socials-viuen-un-record-de-nous-afiliats-despres-del-29n/noticia/3443932/",
+      "published": "2026-12-06T17:39:07+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 57,
+      "title": "Vuit detinguts en una operació antidroga en una festa il·legal a Palma",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/detingudes-vuit-persones-operacio-antidroga-festa-illegal-palma/",
+      "published": "2026-12-06T17:33:17+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 58,
+      "title": "Barcelona i Joan Dausà participen en l’encesa de llums de l’arbre de Nadal de Betlem, a Cisjordània",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/politica/joan-dausa-barcelona-encesa-llums-arbre-nadal-betlem/",
+      "published": "2026-12-06T17:24:18+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 59,
+      "title": "Els tions conquereixen Torredembarra: els infants del poble els busquen en carrers i places",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/els-tions-conquereixen-torredembarra-els-infants-del-poble-els-busquen-en-carrers-i-places/noticia/3443978/",
+      "published": "2026-12-06T17:11:40+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6440864/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/els-tions-conquereixen-torredembarra-els-infants-del-poble-els-busquen-en-carrers-i-places/noticia/3443978/"
+      }
+    },
+    {
+      "page": 60,
+      "title": "Ripoll s'omple de caganers humans en una acció per respondre a la censura d'Instagram",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/ripoll-somple-de-caganers-humans-en-una-accio-per-respondre-a-la-censura-dinstagram/noticia/3443979/",
+      "published": "2026-12-06T17:05:23+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 61,
+      "title": "Rosalía rep el premi Masterpiece of the Decade de ‘Variety’ pel disc ‘Lux’",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/cultura/rosalia-premi-masterpiece-of-the-decade-variety/",
+      "published": "2026-12-06T16:37:27+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 62,
+      "title": "Les pluges generalitzades acumulen més de 100 litres per metre quadrat en municipis de la Safor i la Valldigna",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/pluges-generalitzades-deixen-mes-cent-litres-metre-quadrat-municipis-safor-valldigna/",
+      "published": "2026-12-06T16:28:52+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 63,
+      "title": "Una altra baixa sensible per al Barça: Pedri es perdrà els pròxims tres partits",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/baixa-pedri-barca-tres-partits/",
+      "published": "2026-12-06T15:12:21+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 64,
+      "title": "betevé notícies migdia",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/btv-noticies-migdia/beteve-noticies-migdia-785/",
+      "published": "2026-12-06T15:08:24+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 65,
+      "title": "Un noi de 23 anys es cola a la intranet del Port de Barcelona per moure droga des de la presó d’Estremera",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/successos/alcasec-hacker-colar-intranet-port-barcelona-moure-droga-des-preso-d-estremera_1_5935043.html",
+      "published": "2026-12-06T15:01:09+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 66,
+      "title": "El Girona destapa el Barça més fràgil des del 2017: l’Instant Replay de l’ARA",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/basquet/acb/gran-davallada-barca-instant-replay-ara_1_5934985.html",
+      "published": "2026-12-06T14:20:19+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 67,
+      "title": "La colombiana Piedad Bonnett, seleccionada per a la residència literària Narrar Barcelona",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-colombiana-piedad-bonnett-seleccionada-per-a-la-residencia-literaria-narrar-barcelona/noticia/3443943/",
+      "published": "2026-12-06T14:11:58+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 68,
+      "title": "El cos de Pedri també diu prou",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/barca/cos-pedri-tambe-diu-prou_1_5935048.html",
+      "published": "2026-12-06T14:09:36+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 69,
+      "title": "Un centenar de caganers i un miler de curiosos omplen la plaça del Monestir de Ripoll en la primera ‘caganerada’ de Catalunya",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/centenar-caganers-miler-curiosos-omplen-placa-ripoll-primera-caganerada-catalunya/",
+      "published": "2026-12-06T14:03:24+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 70,
+      "title": "L'Ajuntament de València insisteix a tenir un nom bilingüe després de renunciar a canviar l'accent",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/lajuntament-de-valencia-insisteix-a-tenir-un-nom-bilingue-despres-de-renunciar-a-canviar-laccent/noticia/3443961/",
+      "published": "2026-12-06T14:00:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 71,
+      "title": "13 espècies invasores perilloses colonitzen nous territoris i s'expandeixen per la Península",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/13-especies-invasores-perilloses-colonitzen-nous-territoris-i-sexpandeixen-per-la-peninsula/noticia/3443915/",
+      "published": "2026-12-06T13:55:31+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 72,
+      "title": "La Festa del Tió de Mura arrenca amb la previsió de rebre tres mil visitants cada dia",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/festa-tio-mura-arrenca-previsions-tres-mil-visitants-diaris/",
+      "published": "2026-12-06T13:50:43+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 73,
+      "title": "Feijóo defensa una coalició sòlida amb Vox, però veu difícil la investidura abans de Reis",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/feijoo-coalicio-solida-vox-dificil-investidura-abans-reis/",
+      "published": "2026-12-06T13:35:30+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 74,
+      "title": "Rull restitueix l’escut de Catalunya retirat durant el franquisme: “No tocaran ni un símbol de la nació catalana”",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/rull-restitueix-escut-catalunya-retirat-franquisme/",
+      "published": "2026-12-06T13:14:25+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 75,
+      "title": "Per què la Loteria de Nadal és més barata que mai?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/finances-personals/loteria-nadal-mes-barata-mai_1_5933398.html",
+      "published": "2026-12-06T13:00:26+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 76,
+      "title": "“L’extrema dreta comença a ser qüestionada”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/l-extrema-dreta-comenca-questionada_128_5931077.html",
+      "published": "2026-12-06T13:00:26+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 77,
+      "title": "Meg Ryan, contra les cordes per un conflicte laboral amb un exassistent",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/gent/meg-ryan-cordes-conflicte-laboral-exassistent_1_5932631.html",
+      "published": "2026-12-06T13:00:25+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 78,
+      "title": "Joan Dausà participa en l’encesa dels llums de Nadal de Betlem amb l’artista palestina Lina Salibi",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/joan-dausa-participa-encesa-llums-nadal-betlem-artista-palestina-lina-salibi/",
+      "published": "2026-12-06T12:55:39+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 79,
+      "title": "Francina Armengol fa una crida a defensar, sense escatimar esforços, els valors de la constitució espanyola del 1978",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/francina-armengol-crida-defensar-esforcos-valors-constitucio-1978/",
+      "published": "2026-12-06T12:41:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 80,
+      "title": "Els tres motius que expliquen la crisi de Ford a Europa",
+      "source": "ARA",
+      "articleUrl": "https://motor.ara.cat/novetats/tres-motius-expliquen-crisi-ford-europa_1_5934958.html",
+      "published": "2026-12-06T12:35:03+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 81,
+      "title": "Israel anuncia que ha matat el líder del braç armat de Hamas a Gaza",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/israel-mata-al-lider-del-brac-armat-de-hamas-en-un-atac-a-gaza/noticia/3443933/",
+      "published": "2026-12-06T08:46:37+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 82,
+      "title": "Israel mata a Gaza el líder del braç armat de Hamàs",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/israel-assegura-matat-gaza-lider-brac-armat-hamas_1_5934930.html",
+      "published": "2026-12-06T08:37:21+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 83,
+      "title": "Feijóo prioritza una coalició amb Vox i espera arribar a un acord programàtic abans de Nadal",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/madrid-celebra-constitucio-despres-triomf-pp-vox_1_5934872.html",
+      "published": "2026-12-06T08:00:36+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 84,
+      "title": "Una polèmica que pot millorar una subvenció cultural",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/llengua/polemica-pot-millorar-subvencio-cultural_1_5934413.html",
+      "published": "2026-12-06T08:00:35+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 85,
+      "title": "Així poden atacar el PP i Vox l’autogovern i el català",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/eleccions-generals/aixi-atacar-pp-vox-l-autogovern-catala_1_5933161.html",
+      "published": "2026-12-06T08:00:32+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 86,
+      "title": "El nucli dur de Feijóo amb què arriba a la Moncloa",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/nucli-dur-feijoo-moncloa_1_5930813.html",
+      "published": "2026-12-06T08:00:32+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 87,
+      "title": "Rotterdam, la ciutat que va renéixer de les cendres i va convertir l’arquitectura en la seva identitat",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/rotterdam-ciutat-reneixer-cendres-convertir-l-arquitectura-seva-identitat_130_5930744.html",
+      "published": "2026-12-06T08:00:31+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 88,
+      "title": "Nicolau, el nom nadalenc que pocs catalans trien",
+      "source": "ARA",
+      "articleUrl": "https://criatures.ara.cat/criatures/nicolau-nom-nadalenc-pocs-catalans-trien_1_5929472.html",
+      "published": "2026-12-06T08:00:28+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 89,
+      "title": "Grifols: nova transfusió de sang",
+      "source": "ARA",
+      "articleUrl": "https://empreses.ara.cat/opinio/grifols-nova-transfusio-sang_129_5932046.html",
+      "published": "2026-12-06T07:57:25+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 90,
+      "title": "De \"funar\" a \"xarca\" o \"aura\": 20 mots que mostren com l'argot juvenil evoluciona vertiginosament",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/de-funar-a-charca-o-aura-20-mots-que-mostren-com-largot-juvenil-evoluciona-vertiginosament/noticia/3435697/",
+      "published": "2026-12-06T07:40:44+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 91,
+      "title": "El professorat pren la paraula: \"No es pot fer escola inclusiva amb una mà lligada a l'esquena\"",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-professorat-pren-la-paraula-no-es-pot-fer-escola-inclusiva-amb-una-ma-lligada-a-lesquena/noticia/3443469/",
+      "published": "2026-12-06T07:19:29+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 92,
+      "title": "La intel·ligència artificial és intel·ligent de debò? 70 anys d'investigació no ho han aclarit",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-intelligencia-artificial-es-intelligent-de-debo-70-anys-dinvestigacio-no-ho-han-aclarit/noticia/3438282/",
+      "published": "2026-12-06T07:01:33+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 93,
+      "title": "Crear un agent d'IA per tractar amb el banc i gestionar les finances, un futur que planteja dubtes",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/crear-un-agent-dia-per-tractar-amb-el-banc-i-gestionar-les-finances-un-futur-que-planteja-dubtes/noticia/3443884/",
+      "published": "2026-12-06T06:57:47+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6440861/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/crear-un-agent-dia-per-tractar-amb-el-banc-i-gestionar-les-finances-un-futur-que-planteja-dubtes/noticia/3443884/"
+      }
+    },
+    {
+      "page": 94,
+      "title": "“Tenim l’oportunitat de reindustrialitzar el país amb empreses sorgides dels nostres laboratoris”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/tecnologia/l-oportunitat-reindustrialitzar-pais-empreses-sorgides-dels-nostres-laboratoris_128_5919436.html",
+      "published": "2026-12-06T06:00:04+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 95,
+      "title": "Es confirma: Pedri estarà 10 dies de baixa",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/alarma-pedri-el-canari-ha-acabat-el-partit-contra-el-celta-amb-molesties/noticia/3443927/",
+      "published": "2026-12-06T00:36:48+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    }
+  ]
+}
