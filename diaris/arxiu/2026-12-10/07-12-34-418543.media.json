@@ -1,0 +1,154 @@
+{
+  "version": 3,
+  "pages": [
+    {
+      "page": 2,
+      "title": "Els supervivents de l’incendi de Sant Boi, disposats a denunciar la propietària que els amuntegava: “Volem justícia”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/emergencia-social/supervivents-incendi-sant-boi-disposats-denunciar-propietaria-volem-justicia_1_5936306.html",
+      "published": "2026-12-10T07:00:41+01:00",
+      "priority": "1 · Urgent",
+      "tone": "bad"
+    },
+    {
+      "page": 3,
+      "title": "Israel, davant del nou govern d'Eisenkot: què canviarà al país i què passarà amb els palestins",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/israel-davant-del-nou-govern-deisenkot-que-canviara-al-pais-i-que-passara-amb-els-palestins/noticia/3444360/",
+      "published": "2026-12-10T07:00:56+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 4,
+      "title": "Neonazis, negocis foscos i només homes: així és el primer govern ultra a Alemanya des del nazisme",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/europa/neonazis-negocis-foscos-nomes-homes-aixi-govern-ultra-alemanya-des-nazisme_1_5937233.html",
+      "published": "2026-12-10T07:00:41+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 5,
+      "title": "La previsió de dijous: pocs canvis a l'espera d'un front",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dijous-pocs-canvis-a-lespera-dun-front/noticia/3444374/",
+      "published": "2026-12-09T19:15:00+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6441446/embed/",
+        "source": "3CatInfo · El temps",
+        "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dijous-pocs-canvis-a-lespera-dun-front/noticia/3444374/"
+      }
+    },
+    {
+      "page": 6,
+      "title": "SOS alimentari: el planeta perd capacitat per produir blat, arròs i cacau",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/medi-ambient/sos-alimentari-planeta-perd-capacitat-produir-blat-arros-cacau_1_5938131.html",
+      "published": "2026-12-10T07:05:46+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 7,
+      "title": "Un dels supervivents del Passeig de Sant Joan",
+      "source": "ARA",
+      "articleUrl": "https://empreses.ara.cat/empreses/dels-supervivents-passeig-sant-joan_1_5937661.html",
+      "published": "2026-12-10T07:00:41+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 8,
+      "title": "Noa Jiménez, un nou as a la màniga de Pere Romeu",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/barca-femeni/noa-jimenez-nou-as-maniga-pere-romeu_130_5895261.html",
+      "published": "2026-12-10T07:00:40+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 9,
+      "title": "Qui eren els Duryea? La família nord-americana que es va fer d’or amb Maizena",
+      "source": "ARA",
+      "articleUrl": "https://empreses.ara.cat/empreses/duryea-familia-nord-americana-d-or-maizena_1_5937453.html",
+      "published": "2026-12-10T07:00:39+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 10,
+      "title": "Cuina honesta, tracte proper i clients satisfets a la Palma de Cervelló",
+      "source": "ARA",
+      "articleUrl": "https://mengem.ara.cat/mengem/cuina-honesta-tracte-proper-clients-satisfets-palma-cervello_130_5935661.html",
+      "published": "2026-12-10T07:00:39+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 11,
+      "title": "El mapa sonor d’afecte i memòria de Meritxell Colell Aparicio",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/cultura/cinema/critiques/critica-lejos-arboles-mapa-sonor-afecte-memoria-meritxell-colell-aparicio_1_5937186.html",
+      "published": "2026-12-10T07:00:39+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 12,
+      "title": "Gairebé un milió de catalans viu en zones de gran precarietat: consulta les dades del teu municipi",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/gairebe-un-milio-de-catalans-viu-en-zones-de-gran-precarietat-consulta-les-dades-del-teu-municipi/noticia/3444412/",
+      "published": "2026-12-10T07:00:02+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 13,
+      "title": "El FC Barcelona refusa la petició de Dani Alves d’utilitzar el Camp Nou per valorar la sentència d’absolució",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/el-fc-barcelona-refusa-la-peticio-de-dani-alves-dutilitzar-el-camp-nou-per-valorar-la-sentencia-dabsolucio/",
+      "published": "2026-12-10T06:21:25+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 14,
+      "title": "Factorial es reforça a Alemanya amb l’adquisició de Kenjo",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/tecnologia/factorial-reforca-alemanya-l-adquisicio-kenjo_1_5937804.html",
+      "published": "2026-12-10T06:05:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 15,
+      "title": "Novembre de rècord: la Terra supera per primer cop els 2 °C d’escalfament",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/medi-i-crisi-climatica/novembre-record-terra-supera-cop-2-0c-d-escalfament_1_5937803.html",
+      "published": "2026-12-10T04:00:30+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 16,
+      "title": "El Puigdemont més emotiu repassa el seu exili i es mostra com no ho havia fet mai",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/el-puigdemont-mes-emotiu-repassa-el-seu-exili-i-es-mostra-com-no-ho-havia-fet-mai/",
+      "published": "2026-12-10T00:41:39+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 17,
+      "title": "Així queda la classificació de la Champions a la jornada 6: el Barça continua l'escalada",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/aixi-queda-la-classificacio-de-la-champions-a-la-jornada-6-el-barca-se-situa-lider/noticia/3444200/",
+      "published": "2026-12-10T00:00:59+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    }
+  ]
+}
