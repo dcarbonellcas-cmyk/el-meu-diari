@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T09:00:06.863818+01:00",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T09:09:24.085227+01:00",
   "pdf": "diaris/avui.pdf",
-  "count": 27,
+  "count": 31,
   "sources": [
     "3CatInfo",
     "VilaWeb",
@@ -11,5 +11,5 @@
     "3CatInfo · El temps"
   ],
   "unavailableSources": [],
-  "fingerprint": "c1a017d38f0ef71995f4c1ec51586275e33b3f465e62de02dd12c95ce33e567f"
+  "fingerprint": "3b61be91e4158748ed5aec573e892688e2a345cb674256a90aae5477c860d2ac"
 }
