@@ -3,106 +3,186 @@
   "pages": [
     {
       "page": 2,
-      "title": "La previsió de diumenge: final de setmana sense novetats",
-      "source": "3CatInfo · El temps",
-      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-diumenge-final-de-setmana-sense-novetats/noticia/3444892/",
-      "published": "2026-12-12T11:54:19+01:00",
-      "priority": "2 · Important",
-      "tone": "other",
-      "video": {
-        "url": "https://www.3cat.cat/3cat/video/6442126/embed/",
-        "source": "3CatInfo · El temps",
-        "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-diumenge-final-de-setmana-sense-novetats/noticia/3444892/"
-      }
+      "title": "Extingit un incendi en un edifici de 20 plantes de la plaça de Tetuán",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/extingit-incendi-placa-tetuan/",
+      "published": "2026-12-14T00:43:49+01:00",
+      "priority": "1 · Urgent",
+      "tone": "bad"
     },
     {
       "page": 3,
-      "title": "Trobada de meteoròlegs Wettergipfel a Àustria: els Alps davant el repte del canvi climàtic",
-      "source": "3CatInfo · El temps",
-      "articleUrl": "https://www.3cat.cat/3catinfo/trobada-de-meteorolegs-wettergipfel-a-austria-els-alps-davant-el-repte-del-canvi-climatic/noticia/3443947/",
-      "published": "2026-12-12T11:13:50+01:00",
-      "priority": "2 · Important",
-      "tone": "other",
-      "video": {
-        "url": "https://www.3cat.cat/3cat/video/6442025/embed/",
-        "source": "3CatInfo · El temps",
-        "articleUrl": "https://www.3cat.cat/3catinfo/trobada-de-meteorolegs-wettergipfel-a-austria-els-alps-davant-el-repte-del-canvi-climatic/noticia/3443947/"
-      }
+      "title": "Van sobreviure segles al Far West, però ara moren de gana: el drama ocult dels gegants del desert",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/crisi-climatica-cactus-saguaro-sonora-arizona_3_5924698.html",
+      "published": "2026-12-14T07:00:11+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad"
     },
     {
       "page": 4,
-      "title": "“Hi ha milers de nens que no tenen l’oportunitat de fer amics en català”",
-      "source": "ARA",
-      "articleUrl": "https://www.ara.cat/llengua/hi-milers-nens-no-tenen-l-oportunitat-amics-catala_1_5941442.html",
-      "published": "2026-12-13T07:01:08+01:00",
+      "title": "Puigdemont suspèn tots els actes previstos amb motiu del dol oficial per la mort del president Maragall",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/puigdemont-suspen-actes-dol-maragall/",
+      "published": "2026-12-14T00:27:11+01:00",
       "priority": "3 · Altres notícies",
-      "tone": "other"
+      "tone": "bad"
     },
     {
       "page": 5,
-      "title": "Videojocs que parlen en català: opcions per regalar aquest Nadal",
-      "source": "3CatInfo",
-      "articleUrl": "https://www.3cat.cat/3catinfo/videojocs-que-parlen-en-catala-opcions-per-regalar-aquest-nadal/noticia/3442560/",
-      "published": "2026-12-13T06:26:28+01:00",
+      "title": "La política plora la mort de Maragall: “Ens ha deixat el millor alcalde”",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/politica/politica-plora-mort-maragall-ens-ha-deixat-el-millor-alcalde/",
+      "published": "2026-12-14T00:02:16+01:00",
       "priority": "3 · Altres notícies",
-      "tone": "other",
-      "video": {
-        "url": "https://www.3cat.cat/3cat/video/6355915/embed/",
-        "source": "3CatInfo",
-        "articleUrl": "https://www.3cat.cat/3catinfo/videojocs-que-parlen-en-catala-opcions-per-regalar-aquest-nadal/noticia/3442560/"
-      }
+      "tone": "bad"
     },
     {
       "page": 6,
-      "title": "\"Afanya't abans que s'esgoti!\": així prolifera el màrqueting de l'escassedat que t'empeny a comprar",
-      "source": "3CatInfo",
-      "articleUrl": "https://www.3cat.cat/3catinfo/afanyat-abans-que-sesgoti-aixi-prolifera-el-marqueting-de-lescassedat-que-tempeny-a-comprar/noticia/3444042/",
-      "published": "2026-12-13T06:23:33+01:00",
-      "priority": "3 · Altres notícies",
+      "title": "Al Govern li interessa frenar la inflació?",
+      "source": "ARA",
+      "articleUrl": "https://empreses.ara.cat/opinio/govern-li-interessa-frenar-inflacio_129_5941869.html",
+      "published": "2026-12-14T07:00:13+01:00",
+      "priority": "2 · Important",
       "tone": "other"
     },
     {
       "page": 7,
-      "title": "\"Perdre memòria és normal amb l'edat\": set tòpics falsos sobre les malalties neuromusculars i degeneratives",
-      "source": "3CatInfo",
-      "articleUrl": "https://www.3cat.cat/3catinfo/perdre-memoria-es-normal-amb-ledat-set-topics-falsos-sobre-les-malalties-neuromusculars-i-degeneratives/noticia/3443703/",
-      "published": "2026-12-13T06:21:17+01:00",
-      "priority": "3 · Altres notícies",
-      "tone": "other"
+      "title": "La previsió de dilluns: cel assolellat i boira extensa i persistent a Ponent",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dilluns-cel-assolellat-i-boira-extensa-i-persistent-a-ponent/noticia/3444923/",
+      "published": "2026-12-13T20:00:00+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6442286/embed/",
+        "source": "3CatInfo · El temps",
+        "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dilluns-cel-assolellat-i-boira-extensa-i-persistent-a-ponent/noticia/3444923/"
+      }
     },
     {
       "page": 8,
-      "title": "Quan una malaltia ho canvia tot: \"Em van posar el fill a sobre i no notava la seva pell\"",
+      "title": "Les sis reunions Sánchez-Feijóo fins ara: de la cordialitat inicial al xoc pel traspàs de poders",
       "source": "3CatInfo",
-      "articleUrl": "https://www.3cat.cat/3catinfo/quan-una-malaltia-ho-canvia-tot-em-van-posar-el-fill-a-sobre-i-no-notava-la-seva-pell/noticia/3444012/",
-      "published": "2026-12-13T06:19:21+01:00",
+      "articleUrl": "https://www.3cat.cat/3catinfo/les-sis-reunions-sanchez-feijoo-fins-ara-de-la-cordialitat-inicial-al-xoc-pel-traspas-de-poders/noticia/3389673/",
+      "published": "2026-12-14T07:09:35+01:00",
       "priority": "3 · Altres notícies",
       "tone": "other"
     },
     {
       "page": 9,
-      "title": "Una família marcada per l'esclerosi múltiple: \"Seré la següent?\"",
+      "title": "Sánchez i Feijóo es reuneixen aquest dilluns en un ambient tens per les 93 exigències del PP",
       "source": "3CatInfo",
-      "articleUrl": "https://www.3cat.cat/3catinfo/una-familia-marcada-per-lesclerosi-multiple-sere-la-seguent/noticia/3444736/",
-      "published": "2026-12-13T06:17:31+01:00",
+      "articleUrl": "https://www.3cat.cat/3catinfo/sanchez-i-feijoo-es-reuneixen-aquest-dilluns-en-un-ambient-tens-per-les-93-exigencies-del-pp/noticia/3444999/",
+      "published": "2026-12-14T07:08:41+01:00",
       "priority": "3 · Altres notícies",
       "tone": "other"
     },
     {
       "page": 10,
-      "title": "Gran ressò en la premsa internacional del retorn del president Puigdemont",
-      "source": "VilaWeb",
-      "articleUrl": "https://www.vilaweb.cat/noticies/gran-resso-en-la-premsa-internacional-del-retorn-del-president-puigdemont/",
-      "published": "2026-12-13T00:22:57+01:00",
+      "title": "Maragall i el president polonès",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/maragall-president-polones_129_5941082.html",
+      "published": "2026-12-14T07:00:14+01:00",
       "priority": "3 · Altres notícies",
       "tone": "other"
     },
     {
       "page": 11,
-      "title": "Antoni Llabrés reclama un gran acord per garantir el futur del català",
-      "source": "VilaWeb",
-      "articleUrl": "https://www.vilaweb.cat/noticies/antoni-llabres-reclama-gran-acord-futur-catala/",
-      "published": "2026-12-13T00:04:31+01:00",
+      "title": "Les maragallades: ocurrències o genialitats?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/maragallades-ocurrencies-genialitats_1_5343963.html",
+      "published": "2026-12-14T07:00:14+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 12,
+      "title": "L’homenatge amagat a Maragall als carrers de Barcelona",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/barcelona/l-homenatge-amagat-maragall-als-carrers-barcelona_1_5941617.html",
+      "published": "2026-12-14T07:00:14+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 13,
+      "title": "Un trau al dit, un plat fred de macarrons i un ‘hat trick’ històric",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/futbol/trau-dit-plat-fred-macarrons-hat-trick-historic_1_5941989.html",
+      "published": "2026-12-14T07:00:13+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 14,
+      "title": "Els nous fàrmacs que frenen l’Alzheimer només estan disponibles en centres privats",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/salut/nous-farmacs-frenen-l-alzheimer-nomes-disponibles-centres-privats_1_5937926.html",
+      "published": "2026-12-14T07:00:13+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 15,
+      "title": "Espanya té la meitat d’empreses innovadores que la mitjana europea",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/macroeconomia/espanya-meitat-d-empreses-innovadores-mitjana-europea_1_5940023.html",
+      "published": "2026-12-14T07:00:12+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 16,
+      "title": "“Si agafes un article científic a l’atzar, el més probable és que sigui fals”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/ciencia-medi-ambient/agafes-article-cientific-l-atzar-mes-probable-sigui-fals_128_5938851.html",
+      "published": "2026-12-14T07:00:11+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 17,
+      "title": "Honda renova el cim de la seva cúpula mundial",
+      "source": "ARA",
+      "articleUrl": "https://empreses.ara.cat/directius/honda-renova-cim-seva-cupula-mundial_1_5937853.html",
+      "published": "2026-12-14T07:00:10+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 18,
+      "title": "“Vam fer un Camp Nou de xocolata tan gran, que necessitàvem una furgoneta per traslladar-lo”",
+      "source": "ARA",
+      "articleUrl": "https://mengem.ara.cat/xefs/vam-camp-nou-xocolata-gran-necessitavem-furgoneta-traslladar_128_5917542.html",
+      "published": "2026-12-14T07:00:10+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 19,
+      "title": "Així serà el comiat a Pasqual Maragall: capella ardent a Palau oberta a tothom i tres dies de dol",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/aixi-sera-el-comiat-a-pasqual-maragall-capella-ardent-a-palau-oberta-a-tothom-i-tres-dies-de-dol/noticia/3445097/",
+      "published": "2026-12-14T06:50:44+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 20,
+      "title": "Quan i on es farà la capella ardent i el funeral de Pasqual Maragall? Tots els actes de comiat",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/politica/quan-on-fara-capella-ardent-funeral-pasqual-maragall-tots-actes-comiat/",
+      "published": "2026-12-14T06:30:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 21,
+      "title": "L’Alzheimer, l’últim desafiament de Maragall: “Enlloc no està escrit que hagi de ser invencible”",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/pasqual-maragall-alzheimer-fundacio-investigacio/",
+      "published": "2026-12-14T00:14:05+01:00",
       "priority": "3 · Altres notícies",
       "tone": "other"
     }
