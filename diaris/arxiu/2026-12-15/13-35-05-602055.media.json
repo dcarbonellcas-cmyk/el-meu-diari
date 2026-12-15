@@ -1,0 +1,699 @@
+{
+  "version": 3,
+  "pages": [
+    {
+      "page": 2,
+      "title": "Un jove es querella per una agressió el dia de la vaga general de suposats policies de paisà",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/un-jove-es-querella-per-una-agressio-el-dia-de-la-vaga-general-de-suposats-policies-de-paisa/noticia/3445394/",
+      "published": "2026-12-15T12:47:24+01:00",
+      "priority": "2 · Important",
+      "tone": "bad"
+    },
+    {
+      "page": 3,
+      "title": "Els desnonaments es redueixen el 60% a Barcelona amb el decret Maricarmen",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/els-desnonaments-es-redueixen-el-60-a-barcelona-amb-el-decret-maricarmen/noticia/3444752/",
+      "published": "2026-12-15T07:06:09+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad"
+    },
+    {
+      "page": 4,
+      "title": "Centenars de milers de morts i cap protesta: per què els russos callen davant del cost de la guerra?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/europa/centenars-milers-morts-cap-protesta-russos-callen-davant-cost-guerra_1_5939557.html",
+      "published": "2026-12-15T07:00:03+01:00",
+      "priority": "1 · Urgent",
+      "tone": "other"
+    },
+    {
+      "page": 5,
+      "title": "El parlament lliurarà el premi Guillem Agulló dilluns vinent",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/parlament-lliura-premi-guillem-agullo-dilluns-vinent/",
+      "published": "2026-12-15T13:00:06+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 6,
+      "title": "Comiat oficial a Pasqual Maragall: a punt el protocol Canonges al Parlament i la Generalitat",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/politica/comiat-pasqual-maragall-protocol-parlament-generalitat/",
+      "published": "2026-12-15T12:16:22+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 7,
+      "title": "Les pensions s’apujaran un 3,5 % l’any 2027",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/economia/pensions-pujaran-3-5-per-cent-2027/",
+      "published": "2026-12-15T11:35:09+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 8,
+      "title": "Un noi denuncia per tortura policies de paisà que el van agredir durant la vaga general a Barcelona",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/jove-dinou-anys-querella-tortura-policies-paisa-agredir-11n-barcelona/",
+      "published": "2026-12-15T11:03:41+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 9,
+      "title": "Campament reial al Congrés i els Indians 2027: Horaris i espectacle",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/agenda/campament-reis-congres-indians/",
+      "published": "2026-12-15T10:48:04+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 10,
+      "title": "Un espai cada cop més congestionat: els satèl·lits Starlink fan una maniobra d'evasió cada 76 segons",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/un-espai-cada-cop-mes-congestionat-els-satellits-starlink-fan-una-maniobra-devasio-cada-76-segons/noticia/3445352/",
+      "published": "2026-12-15T10:30:10+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 11,
+      "title": "La inflació frena l'escalada dels últims mesos però encara és del 3,9%: què puja i què baixa",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-inflacio-frena-lescalada-dels-ultims-mesos-pero-encara-es-del-3-9-que-puja-i-que-baixa/noticia/3445365/",
+      "published": "2026-12-15T10:33:58+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 12,
+      "title": "La inflació definitiva del novembre confirma una pujada del 3,5% de les pensions el 2027",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/inflacio-definitiva-novembre-confirma-pujada-3-5-pensions-2027_1_5942816.html",
+      "published": "2026-12-15T09:02:18+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 13,
+      "title": "La previsió de dimarts: l'anticicló es manté ferm",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dimarts-fermesa-de-lanticiclo/noticia/3445114/",
+      "published": "2026-12-14T19:51:27+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6442542/embed/",
+        "source": "3CatInfo · El temps",
+        "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-de-dimarts-fermesa-de-lanticiclo/noticia/3445114/"
+      }
+    },
+    {
+      "page": 14,
+      "title": "El Consell de Ministres aprova la pujada d'un 3,5% de les pensions pel 2027",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/les-pensions-pujaran-un-3-5-el-2027-el-consell-de-ministres-aprova-avui-lincrement/noticia/3445357/",
+      "published": "2026-12-15T09:00:51+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 15,
+      "title": "La UE aprova el sistema de conducció autònoma de Tesla per a tots els estats membres",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/ue-aprova-sistema-conduccio-assistida-tesla-tots-estats-membres/",
+      "published": "2026-12-15T13:28:11+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 16,
+      "title": "Quant deu cada català? I cada madrileny?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/comptes-publics/deu-catala-madrileny_1_5943818.html",
+      "published": "2026-12-15T13:23:39+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 17,
+      "title": "Carlos Alcaraz confirma l’assistència al 74è Trofeu Comte de Godó 2027",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/carlos-alcaraz-confirma-assistencia-trofeu-comte-godo-2027/",
+      "published": "2026-12-15T13:09:18+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 18,
+      "title": "Piedad Bonnett no descarta de renunciar a la residència Narrar Barcelona si la polèmica s’agreuja",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/piedad-bonnett-no-descarta-renunciar-a-la-residencia-narrar-barcelona-si-la-polemica-sagreuja/",
+      "published": "2026-12-15T13:01:04+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 19,
+      "title": "Guitarricadelafuente defensa els barcelonins de les crítiques de l’actor de moda de Hollywood",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/gent/guitarricadelafuente-defensa-barcelonins-critiques-l-actor-moda-hollywood_1_5943781.html",
+      "published": "2026-12-15T12:42:53+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 20,
+      "title": "Els Mossos tornen a reconstruir la caiguda mortal d’Isak Andic a Collbató",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/successos/mossos-tornen-reconstruir-caiguda-mortal-d-isak-andic-collbato_1_5943797.html",
+      "published": "2026-12-15T12:37:34+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 21,
+      "title": "‘La bola negra’ arrasa a les nominacions als Premis Goya 2027",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/cultura/nominacions-premis-goya-2027/",
+      "published": "2026-12-15T12:37:30+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 22,
+      "title": "Totes les nominacions dels Premis Goya 2027: \"La bola negra\" i \"El ser querido\" lideren la llista",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/totes-les-nominacions-dels-premis-goya-2027-la-bola-negra-el-ser-querido-i-amarga-navidad-lideren-la-llista/noticia/3445406/",
+      "published": "2026-12-15T12:25:52+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 23,
+      "title": "Investiguen amenaces LGTB-fòbiques i xenòfobes contra dos professors de Sentmenat",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/investiguen-amenaces-professors-sentmenat/",
+      "published": "2026-12-15T12:24:08+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 24,
+      "title": "El Consell d’Europa torna a carregar contra la imposició d’un mínim d’hores de castellà a les escoles catalanes",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/consell-d-europa-torna-carregar-minim-castella-escoles-catalanes_1_5943805.html",
+      "published": "2026-12-15T12:20:55+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 25,
+      "title": "Denuncien un cas de discriminació per l’ús del català en un aparcament municipal",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/denuncien-discriminacio-catala-aparcament-municipal-bsm/",
+      "published": "2026-12-15T12:20:47+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 26,
+      "title": "Colòmbia trenca relacions diplomàtiques amb Cuba i Nicaragua i n’expulsa el personal diplomàtic",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/colombia-trenca-relacions-diplomatiques-cuba-nicaragua-expulsa-personal-diplomatic/",
+      "published": "2026-12-15T12:14:16+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 27,
+      "title": "Estalviar en els rebuts de la llum i el gas, més fàcil",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/energia/estalviar-rebuts-llum-gas-mes-facil_1_5943762.html",
+      "published": "2026-12-15T12:10:24+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 28,
+      "title": "ADIF reobrirà dijous la línia de gran velocitat entre Andalusia i Madrid",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/adif-reprendra-dijous-circulacio-tgv-andalusia-madrid/",
+      "published": "2026-12-15T12:07:05+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 29,
+      "title": "Marcé matisa ara que \"Narrar Barcelona\" no és una beca i per això no calia jurat per adjudicar-la",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/marce-matisa-ara-que-narrar-barcelona-no-es-una-beca-i-per-aixo-no-calia-jurat-per-adjudicar-la/noticia/3445379/",
+      "published": "2026-12-15T12:06:54+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 30,
+      "title": "Oriol Nel·lo: “El llegat de Maragall és una Barcelona més justa i amb els barris al centre”",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/oriol-nello-llegat-maragall-barcelona-mes-justa/",
+      "published": "2026-12-15T12:05:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 31,
+      "title": "Pessebres vivents a Barcelona 2026: dates a la Marina, torre del Suro, Torre Baró i més propostes",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/agenda/pessebre-vivent-barcelona/",
+      "published": "2026-12-15T12:00:38+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 32,
+      "title": "Restablert el servei habitual a les línies R2 nord i R11 després de les obres de Montcada",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/restablert-servei-r2-nord-r11/",
+      "published": "2026-12-15T11:54:14+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 33,
+      "title": "Capella ardent oberta a la ciutadania i 4 dies de dol: així serà el comiat a l’expresident Maragall",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/politica/quan-on-fara-capella-ardent-funeral-pasqual-maragall-tots-actes-comiat/",
+      "published": "2026-12-15T11:45:08+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 34,
+      "title": "El Consell d’Europa insisteix contra la imposició d’un mínim d’ensenyament en castellà a Catalunya",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/consell-europa-insisteix-contra-imposicio-minim-ensenyament-castella-catalunya/",
+      "published": "2026-12-15T11:44:30+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 35,
+      "title": "Premis Goya: \"La bola negra\" arrasa i iguala amb 20 candidatures la pel·lícula més nominada de la història",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/premis-goya-la-bola-negra-arrasa-i-iguala-amb-20-candidatures-la-pellicula-mes-nominada-de-la-historia/noticia/3445285/",
+      "published": "2026-12-15T11:41:32+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 36,
+      "title": "‘La bola negra’ també arrasa en les nominacions als Goya i iguala el rècord històric d’‘El buen patrón’",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/cultura/cinema/bola-negra-arrasa-nominacions-als-goya_1_5943745.html",
+      "published": "2026-12-15T11:32:32+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 37,
+      "title": "Cavalcada de les carteres reials de Gràcia 2027: Recorregut i on entregar les cartes",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/agenda/carteres-reials-gracia/",
+      "published": "2026-12-15T11:25:20+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 38,
+      "title": "Bus Turístic per veure els llums de Nadal a Barcelona: Horaris i com reservar els bitllets el 2026",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/agenda/bus-turistic-llums-nadal-barcelona/",
+      "published": "2026-12-15T11:20:10+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 39,
+      "title": "La línia d'alta velocitat Madrid-Sevilla, tallada des de l'accident d'Urda, reobrirà dijous",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-linia-dalta-velocitat-madrid-sevilla-tallada-des-de-laccident-durda-reobrira-dijous/noticia/3445372/",
+      "published": "2026-12-15T11:19:38+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 40,
+      "title": "Apunyalat un menor a Nou Barris: els Mossos ho investiguen com una rivalitat entre bandes",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/apunyalat-menor-15-anys-nou-barris-rivalitat-entre-bandes/",
+      "published": "2026-12-15T11:12:25+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 41,
+      "title": "On entregar la carta als Reis d’Orient 2026 a Barcelona? Llocs i horaris",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/agenda/mapa-on-entregar-carta-reis-orient/",
+      "published": "2026-12-15T11:11:29+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 42,
+      "title": "Detingut un regidor del PP pel cas contra el narcotraficant Sito Miñanco",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/detingut-regidor-pp-pel-cas-narcotraficant-sito-minanco_1_5943746.html",
+      "published": "2026-12-15T11:09:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 43,
+      "title": "Bon dia Barcelona",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/bon-dia-barcelona/bon-dia-barcelona-193/",
+      "published": "2026-12-15T10:56:44+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 44,
+      "title": "Xavier Marcé es defensa de la polèmica pel Narrar Barcelona: “Això és fer política cultural”",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/cultura/xavier-marce-defensa-polemica-narrar-barcelona-politica-cultural/",
+      "published": "2026-12-15T10:46:47+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 45,
+      "title": "La línia d’alta velocitat Madrid-Sevilla reobre dijous, 50 dies després de l’accident d’Urda",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/mobilitat/linia-d-alta-velocitat-madrid-sevilla-reobrira-dijous_1_5943730.html",
+      "published": "2026-12-15T10:45:38+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 46,
+      "title": "Denuncien un treballador d’un aparcament públic de Barcelona per una discriminació lingüística",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/discriminacio-linguistica-aparcament-barcelona/",
+      "published": "2026-12-15T10:44:56+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 47,
+      "title": "Marcé defensa l’adjudicació sense concurs de la residència a Piedad Bonnett i la manté malgrat les crítiques",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/marce-errors-comunicacio-adjudicacio-residencia-narrar-barcelona/",
+      "published": "2026-12-15T10:43:25+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 48,
+      "title": "Elogis a Maragall i el gran teatre del món",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/analisi/elogis-maragall-gran-teatre-mon_1_5943713.html",
+      "published": "2026-12-15T10:10:07+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 49,
+      "title": "Detingut un regidor del PP a Galícia per la vinculació amb la trama de narcotràfic de Sito Miñanco",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/detingut-regidor-pp-galicia-vinculacio-trama-narcotrafic-sito-minanco/",
+      "published": "2026-12-15T10:06:29+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 50,
+      "title": "Veneçuela amnistia més de mil persones (i el PP se’n penja la medalla)",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/america/venecuela-amnistia-mes-mil-persones-pp-n-penja-medalla_1_5943635.html",
+      "published": "2026-12-15T10:06:27+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 51,
+      "title": "Marcé diu ara que la beca Narrar Barcelona és un “encàrrec” i la rebaixa a menys de 50.000 euros",
+      "source": "ARA",
+      "articleUrl": "https://llegim.ara.cat/actualitat/marce-diu-ara-beca-narrar-barcelona-encarrec-rebaixa-50-000-euros_1_5943201.html",
+      "published": "2026-12-15T09:47:32+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 52,
+      "title": "Un documentari inèdit de TV3 retrata com el PSC va apartar Maragall en favor de Montilla",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/maragall-montilla-documentari-tv3/",
+      "published": "2026-12-15T09:45:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 53,
+      "title": "El judici del cas Helena Jubany serà al setembre, gairebé 26 anys després del crim",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-judici-del-cas-helena-jubany-sera-al-setembre-gairebe-26-anys-despres-del-crim/noticia/3445361/",
+      "published": "2026-12-15T09:25:18+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 54,
+      "title": "La Moncloa indultarà l’ex fiscal general? Sánchez no ho aclareix a Feijóo",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/moncloa-indultara-l-ex-fiscal-general-sanchez-no-ho-aclareix-feijoo_1_5943658.html",
+      "published": "2026-12-15T09:15:31+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 55,
+      "title": "El judici pel crim d’Helena Jubany ja té data: durarà un mes i tindrà un únic acusat",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/justicia/judici-pel-crim-d-helena-jubany-ja-data-durara-mes-tindra-unic-acusat_1_5943661.html",
+      "published": "2026-12-15T09:09:15+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 56,
+      "title": "El judici pel crim d’Helena Jubany es farà a la tardor de l’any vinent",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/judici-helena-jubany-data-setembre-octubre-2027/",
+      "published": "2026-12-15T08:59:05+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 57,
+      "title": "Delcy Rodríguez indulta més de mil persones processades per desestabilització política a Veneçuela",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/delcy-rodriguez-indulta-mes-de-mil-persones-a-venecuela/",
+      "published": "2026-12-15T08:39:12+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 58,
+      "title": "Una incidència impedeix pagar amb targeta a les màquines de venda de bitllets del metro i d'FGC",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/una-incidencia-impedeix-pagar-amb-targeta-a-les-maquines-de-venda-de-bitllets-del-metro-i-dfgc/noticia/3445358/",
+      "published": "2026-12-15T08:38:17+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 59,
+      "title": "Redsys reconeix un ciberatac que podria haver afectat tres milions de targetes",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/redsys-ciberatac-tres-milions-targetes/",
+      "published": "2026-12-15T08:27:04+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 60,
+      "title": "Les portades del dimarts 15 de desembre de 2026",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/les-portades-del-dimarts-15-de-desembre-de-2026/",
+      "published": "2026-12-15T08:00:03+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 61,
+      "title": "El comiat institucional de Maragall arrenca avui amb l'arribada del fèretre a la Generalitat",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-comiat-institucional-de-maragall-arrenca-avui-amb-larribada-del-feretre-a-la-generalitat/noticia/3445342/",
+      "published": "2026-12-15T07:20:33+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6442437/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/el-comiat-institucional-de-maragall-arrenca-avui-amb-larribada-del-feretre-a-la-generalitat/noticia/3445342/"
+      }
+    },
+    {
+      "page": 62,
+      "title": "Què està passant amb l'encriptació a internet: pot comportar un fre a la IA per primer cop?",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/que-esta-passant-amb-lencriptacio-a-internet-pot-comportar-un-fre-a-la-ia-per-primer-cop/noticia/3444539/",
+      "published": "2026-12-15T07:18:11+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 63,
+      "title": "El Suprem revisa el cas Rubiales: de la pena a l'absolució per coaccions i la parcialitat del jutge",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-suprem-revisa-el-cas-rubiales-de-la-pena-a-labsolucio-per-coaccions-i-la-parcialitat-del-jutge/noticia/3445262/",
+      "published": "2026-12-15T07:16:09+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 64,
+      "title": "Una vella capsa de galetes que obre les portes d’una història familiar sepultada",
+      "source": "ARA",
+      "articleUrl": "https://llegim.ara.cat/critiques-literaries/vella-capsa-galetes-obre-portes-d-historia-familiar-sepultada_1_5939648.html",
+      "published": "2026-12-15T07:15:19+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 65,
+      "title": "Cinc coses que potser no sabies de Pasqual Maragall",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/cinc-coses-no-sabies-pasqual-maragall_1_5943308.html",
+      "published": "2026-12-15T07:00:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 66,
+      "title": "L’alcalde que dormia a casa dels seus veïns",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/l-alcalde-dormia-casa-dels-veins_1_5940993.html",
+      "published": "2026-12-15T07:00:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 67,
+      "title": "Maragall, font d’inspiració",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/maragall-font-d-inspiracio_129_5943436.html",
+      "published": "2026-12-15T07:00:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 68,
+      "title": "Cua de bou, la recepta de l’Ada Parellada",
+      "source": "ARA",
+      "articleUrl": "https://mengem.ara.cat/receptes/cua-bou-recepta-l-ada-parellada_1_5931216.html",
+      "published": "2026-12-15T07:00:05+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 69,
+      "title": "“Les ecografies estaven bé, però jo no”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/salut/ecografies-estaven-be-no_1_5942920.html",
+      "published": "2026-12-15T07:00:05+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 70,
+      "title": "Un Chalamet messiànic s’espolsa la gravetat i s’entrega a l’espectacle",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/cultura/cinema/critiques/dune-3-timothee-chalamet-messianic_1_5943059.html",
+      "published": "2026-12-15T07:00:04+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 71,
+      "title": "El consens barceloní sobre la diversitat a la ciutat s’esquerda",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/barcelona/consens-barceloni-diversitat-ciutat-s-esquerda_1_5942836.html",
+      "published": "2026-12-15T07:00:04+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 72,
+      "title": "Un vals al carrer i una disco al cementiri: la Viena que no t’esperes",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/vals-carrer-disco-cementiri-viena-no-t-esperes_130_5922435.html",
+      "published": "2026-12-15T07:00:03+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 73,
+      "title": "Un dels pares del Talgo i de l’actual Iberdrola",
+      "source": "ARA",
+      "articleUrl": "https://empreses.ara.cat/directius/dels-pares-talgo-l-actual-iberdrola_1_5942730.html",
+      "published": "2026-12-15T07:00:03+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 74,
+      "title": "Dels retrets a la calma: el camí de Dominik Livakovic",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/barca/dels-retrets-calma-cami-dominik-livakovic_1_5943074.html",
+      "published": "2026-12-15T07:00:03+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 75,
+      "title": "Encarar el Nadal després d’una separació: “Els primers dos anys són els que costen més”",
+      "source": "ARA",
+      "articleUrl": "https://criatures.ara.cat/criatures/encarar-nadal-despres-d-separacio-primers-anys-son-costen-mes_130_5937226.html",
+      "published": "2026-12-15T07:00:02+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 76,
+      "title": "Gràcies, president. Gràcies, Pasqual",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/gracies-president-gracies-pasqual_129_5943065.html",
+      "published": "2026-12-15T06:00:19+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 77,
+      "title": "Guia del partit Saragossa-Barça de la Copa del Rei: horari, on veure’l i alineacions",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/barca/saragossa-barca-copa-rei-2026-2027_1_5942770.html",
+      "published": "2026-12-15T00:05:39+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    }
+  ]
+}
