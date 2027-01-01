@@ -1,0 +1,937 @@
+{
+  "version": 3,
+  "pages": [
+    {
+      "page": 2,
+      "title": "Quinze morts, pel cap baix, entre els quals dos menors, en una nova onada d’atacs israelians contra Gaza",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/atacs-israel-gaza-quinze-morts-gener-2027/",
+      "published": "2027-01-01T17:57:28+01:00",
+      "priority": "1 · Urgent",
+      "tone": "bad"
+    },
+    {
+      "page": 3,
+      "title": "Almenys 13 morts en una segona allau al Caixmir indi en plenes tasques de rescat",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/almenys-13-morts-en-una-segona-allau-al-caixmir-indi-en-plenes-tasques-de-rescat/noticia/3447791/",
+      "published": "2027-01-01T17:39:11+01:00",
+      "priority": "1 · Urgent",
+      "tone": "bad"
+    },
+    {
+      "page": 4,
+      "title": "Tretze morts en una nova allau al Caixmir sota administració índia",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/allaus-caixmir-india-morts-nevades/",
+      "published": "2027-01-01T17:26:16+01:00",
+      "priority": "1 · Urgent",
+      "tone": "bad"
+    },
+    {
+      "page": 5,
+      "title": "Cinc ferits en un incendi en un habitatge del carrer d’Enric Granados",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/ferits-incendi-habitatge-enric-granados/",
+      "published": "2027-01-01T12:10:25+01:00",
+      "priority": "1 · Urgent",
+      "tone": "bad"
+    },
+    {
+      "page": 6,
+      "title": "Un any de l'incendi en un bar als Alps suïssos, la nit de Cap d'Any, en què van morir 41 joves",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/un-any-de-lincendi-en-un-bar-als-alps-suissos-la-nit-de-cap-dany-en-que-van-morir-41-joves/noticia/3447745/",
+      "published": "2027-01-01T11:50:42+01:00",
+      "priority": "1 · Urgent",
+      "tone": "bad"
+    },
+    {
+      "page": 7,
+      "title": "S’ha mort Josep Lluís Gramona Batlle, pioner dels escumosos de llarga criança al Penedès i impulsor del Corpinnat",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/mort-josep-lluis-gramona-batlle-corpinnat/",
+      "published": "2027-01-01T22:02:05+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad"
+    },
+    {
+      "page": 8,
+      "title": "Quatre menors i un adult detinguts per agressió sexual a una menor a Mallorca",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/quatre-menors-i-un-adult-detinguts-per-agressio-sexual-a-una-menor-a-mallorca/noticia/3447785/",
+      "published": "2027-01-01T17:05:14+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad"
+    },
+    {
+      "page": 9,
+      "title": "Balanç de Cap d'Any: 63 detinguts, 22 incendis en domicilis i cap mort a les carreteres",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/balanc-de-cap-dany-63-detinguts-22-incendis-en-domicilis-i-cap-mort-a-les-carreteres/noticia/3447747/",
+      "published": "2027-01-01T11:24:12+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "bad",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445352/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/balanc-de-cap-dany-63-detinguts-22-incendis-en-domicilis-i-cap-mort-a-les-carreteres/noticia/3447747/"
+      }
+    },
+    {
+      "page": 10,
+      "title": "La tempesta Eric deixa 400.000 llars sense llum i posa les Landes i la Gironda en alerta vermella",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-tempesta-eric-deixa-400000-llars-sense-llum-i-posa-les-landes-i-la-gironda-en-alerta-vermella/noticia/3447795/",
+      "published": "2027-01-01T19:45:57+01:00",
+      "priority": "1 · Urgent",
+      "tone": "other"
+    },
+    {
+      "page": 11,
+      "title": "Almenys sis morts en atacs russos a Ucraïna durant l’alto el foc per Cap d’Any",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/europa/almenys-sis-morts-atacs-russos-ucraina-durant-l-alto-foc-cap-d-any_1_5958394.html",
+      "published": "2027-01-01T12:47:02+01:00",
+      "priority": "1 · Urgent",
+      "tone": "other"
+    },
+    {
+      "page": 12,
+      "title": "La previsió pel cap de setmana: nevada al Pirineu i ventades fortes",
+      "source": "3CatInfo · El temps",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-per-cap-dany-i-el-cap-de-setmana-nevada-al-pirineu-i-ventades-fortes/noticia/3447646/",
+      "published": "2026-12-31T10:36:09+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445426/embed/",
+        "source": "3CatInfo · El temps",
+        "articleUrl": "https://www.3cat.cat/3catinfo/la-previsio-per-cap-dany-i-el-cap-de-setmana-nevada-al-pirineu-i-ventades-fortes/noticia/3447646/"
+      }
+    },
+    {
+      "page": 13,
+      "title": "El govern de l’Aragó censura la samarreta reivindicativa del pare del primer nadó de l’any",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/govern-arago-censura-samarreta-escola-publica-primer-nado/",
+      "published": "2027-01-01T19:34:02+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 14,
+      "title": "Habitatge: una proposta disruptiva",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/habitatge-proposta-disruptiva_129_5931303.html",
+      "published": "2027-01-01T16:00:39+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 15,
+      "title": "La vaga dels repartidors a domicili té un seguiment ampli, segons CCOO",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/vaga-repartidors-domicili-glovo-just-eat-uber-eats/",
+      "published": "2027-01-01T14:01:38+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 16,
+      "title": "Viatgers sorpresos per la represa de la vaga als controls de seguretat a l’aeroport de Barcelona",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/economia/viatgers-sorpresos-represa-vaga-controls-seguretat-aeroport-barcelona/",
+      "published": "2027-01-01T13:29:12+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 17,
+      "title": "La represa de la vaga dels vigilants dels controls de seguretat de l’aeroport de Barcelona sorprèn els passatgers",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/vaga-controladors-acces-aeroport-barcelona-gener-2027/",
+      "published": "2027-01-01T13:07:51+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 18,
+      "title": "Els riders tornen a la vaga per Cap d'Any per reclamar condicions dignes",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/els-riders-tornen-a-la-vaga-per-cap-dany-per-reclamar-condicions-dignes/noticia/3447749/",
+      "published": "2027-01-01T12:35:33+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 19,
+      "title": "Els vigilants dels controls de l'aeroport del Prat tornen a fer vaga, però confien tancar un acord",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/els-vigilants-dels-controls-de-laeroport-del-prat-tornen-a-fer-vaga-pero-confien-tancar-un-acord/noticia/3447736/",
+      "published": "2027-01-01T11:22:48+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 20,
+      "title": "2027: l’any en què la inflació s’hauria de moderar. Quins preus pugen? N’hi ha que baixen?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/macroeconomia/2027-l-any-inflacio-s-hauria-moderar-quins-preus-pugen-n-hi-baixen_1_5956267.html",
+      "published": "2027-01-01T08:00:33+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 21,
+      "title": "Les pujades de preus del 2027: com queda el transport públic, els peatges o el gas",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/les-pujades-de-preus-del-2027-com-queda-el-transport-public-els-peatges-o-el-gas/noticia/3447657/",
+      "published": "2027-01-01T07:36:17+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445347/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/les-pujades-de-preus-del-2027-com-queda-el-transport-public-els-peatges-o-el-gas/noticia/3447657/"
+      }
+    },
+    {
+      "page": 22,
+      "title": "Any nou, números nous: novetats en les pensions, el salari mínim o l'edat de jubilació",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/any-nou-numeros-nous-novetats-en-les-pensions-el-salari-minim-o-ledat-de-jubilacio/noticia/3447425/",
+      "published": "2027-01-01T07:35:17+01:00",
+      "priority": "2 · Important",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445351/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/any-nou-numeros-nous-novetats-en-les-pensions-el-salari-minim-o-ledat-de-jubilacio/noticia/3447425/"
+      }
+    },
+    {
+      "page": 23,
+      "title": "Torna la vaga a l’aeroport de Barcelona aquest 1 de gener",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/aerolinies/torna-vaga-l-aeroport-barcelona-aquest-1-gener_1_5958245.html",
+      "published": "2027-01-01T00:52:19+01:00",
+      "priority": "2 · Important",
+      "tone": "other"
+    },
+    {
+      "page": 24,
+      "title": "Divagacions sobre el nas (1865)",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/divagacions-nas-1865_129_5928439.html",
+      "published": "2027-01-01T23:00:13+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 25,
+      "title": "Cuba admet que fabricava drons a la fàbrica atacada pels EUA, però diu que eren \"defensius\"",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/cuba-admet-que-fabricava-drons-a-la-fabrica-atacada-pels-eua-pero-diu-que-eren-defensius/noticia/3447803/",
+      "published": "2027-01-01T22:55:56+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 26,
+      "title": "betevé notícies vespre",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/btv-noticies-vespre/beteve-noticies-vespre-489/",
+      "published": "2027-01-01T20:53:56+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 27,
+      "title": "Eder Sarabia, il·lusionat amb el derbi: “Ens ho creiem, podem guanyar el Barça”",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/eder-sarabia-ilusionat-derbi-ens-ho-creiem-podem-guanyar-barca/",
+      "published": "2027-01-01T20:20:50+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 28,
+      "title": "Els batlles de Lleida i Girona s’oposen a la iniciativa d’espanyolitzar els topònims de les ciutats",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/batlles-lleida-girona-oposen-espanyolitzar-toponims/",
+      "published": "2027-01-01T20:15:52+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 29,
+      "title": "Què ens espera el 2027 a Catalunya? De la pugna per les municipals al nou escenari polític a Madrid",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/que-ens-espera-el-2027-a-catalunya-de-la-pugna-per-les-municipals-al-nou-escenari-politic-a-madrid/noticia/3447561/",
+      "published": "2027-01-01T20:00:54+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445365/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/que-ens-espera-el-2027-a-catalunya-de-la-pugna-per-les-municipals-al-nou-escenari-politic-a-madrid/noticia/3447561/"
+      }
+    },
+    {
+      "page": 30,
+      "title": "Una hora i mitja més de caducitat al Girona",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/girona-fc/hora-mitja-mes-caducitat-girona_1_5958368.html",
+      "published": "2027-01-01T19:45:41+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 31,
+      "title": "Debats retardats",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/debats-retardats_129_5958499.html",
+      "published": "2027-01-01T19:30:26+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 32,
+      "title": "El jubileu!",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/jubileu_129_5958503.html",
+      "published": "2027-01-01T19:30:26+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 33,
+      "title": "On és Maduro un any després?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/america/maduro-any-despres_1_5947522.html",
+      "published": "2027-01-01T19:28:46+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 34,
+      "title": "Trump, el principal agent del caos del planeta",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/editorial/trump-principal-agent-caos-planeta_129_5958484.html",
+      "published": "2027-01-01T19:25:30+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 35,
+      "title": "Ara que no s'ofengui ningú",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/vinyetes/ara-no-s-ofengui-ningu-02-01-2027_134_5957180.html",
+      "published": "2027-01-01T19:10:09+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 36,
+      "title": "De fit a fit",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/vinyetes/fit-fit-02-01-2027_134_5957160.html",
+      "published": "2027-01-01T19:05:04+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 37,
+      "title": "La IA posa els usuaris en alerta davant els ciberatacs: “L’any 2027 augmentaran”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/finances-personals/ia-posa-usuaris-alerta-davant-ciberatacs-l-any-2027-augmentaran_1_5957341.html",
+      "published": "2027-01-01T19:01:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 38,
+      "title": "Els reptes de Salvador Illa per al 2027",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/govern/reptes-salvador-illa-2027_1_5956416.html",
+      "published": "2027-01-01T19:01:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 39,
+      "title": "Nou sentències en contra en un any: el Constitucional estira les orelles al PP d’Ayuso",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/nou-sentencies-any-constitucional-estira-orelles-pp-d-ayuso_1_5956276.html",
+      "published": "2027-01-01T19:01:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 40,
+      "title": "La trama de cocaïna del port (IV): els dissabtes en un locutori de Brians 1",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/successos/trama-cocaina-port-iv-dissabtes-locutori-brians-1_130_5955728.html",
+      "published": "2027-01-01T19:01:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 41,
+      "title": "“Les coses extraordinàries passen en llocs que a primera vista no són bonics”",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/coses-extraordinaries-passen-llocs-primera-vista-no-son-bonics_128_5952496.html",
+      "published": "2027-01-01T19:00:59+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 42,
+      "title": "A la contra",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/vinyetes/ferreres-02-01-2027_134_5957130.html",
+      "published": "2027-01-01T19:00:57+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 43,
+      "title": "‘La de Barcelona’, la cançó d’estiu de betevé, entre els videoclips més vistos en català a YouTube",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/cultura/la-de-barcelona-canco-estiu-beteve-videoclips-mes-vistos-catala-youtube-2026/",
+      "published": "2027-01-01T18:56:36+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 44,
+      "title": "Els Mossos vigilen una festa no autoritzada amb milers d’assistents a la Granja d’Escarp",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/rave-granja-escarp-mossos-milers-assistents/",
+      "published": "2027-01-01T18:47:09+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 45,
+      "title": "Dels núvols al sol: dissabte de vent intens i pujada de la temperatura",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/medi-ambient/temps-barcelona-dissabte-2-gener-suavitat-vent/",
+      "published": "2027-01-01T18:45:26+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 46,
+      "title": "Cap de setmana amb neu, ventades i una muntanya russa tèrmica",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/previsions/cap-setmana-neu-ventades-muntanya-russa-termica_1_5958432.html",
+      "published": "2027-01-01T18:30:34+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 47,
+      "title": "Les Illes superen per primera vegada la xifra de 8.000 emigrants que hi han arribat amb barcassa en un any",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/illes-record-arribada-migrants-pastera-2026/",
+      "published": "2027-01-01T18:28:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 48,
+      "title": "Comença la campanya per tancar ‘Cachitos de hierro y cromo’",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/media/comenca-campanya-tancar-cachitos-hierro-cromo_129_5958493.html",
+      "published": "2027-01-01T18:27:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 49,
+      "title": "Els veïns del pis incendiat a Santa Coloma assenyalen un cas de Diògenes: “Un dia morirem tots”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/veins-pis-incendiat-santa-coloma-assenyalen-cas-diogenes-dia-morirem-tots_1_5958492.html",
+      "published": "2027-01-01T18:26:29+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 50,
+      "title": "La polèmica geopolítica, l’absència de dones i una direcció funcional marquen el concert de Cap d’Any de Viena",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/media/polemica-geopolitica-l-absencia-dones-direccio-funcional-marquen-concert-cap-d-any-viena_1_5958483.html",
+      "published": "2027-01-01T18:11:58+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 51,
+      "title": "Rècord històric: 1.621 participants en el primer bany solidari de l’any i 19.452 euros recaptats",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/mes-1600-persones-primer-bany-2027-platja-sant-sebastia/",
+      "published": "2027-01-01T17:32:28+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 52,
+      "title": "Els Mossos controlen els accessos d'una \"rave\" a la Granja d'Escarp",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/els-mossos-controlen-els-accesos-duna-rave-a-la-granja-descarp/noticia/3447794/",
+      "published": "2027-01-01T17:28:41+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 53,
+      "title": "“Els vikings”, de Rock per Xics, és el videoclip en català més vist del 2026 a YouTube",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/els-vikings-rock-per-xics-videoclip-catala-mes-vist-2026/",
+      "published": "2027-01-01T17:12:44+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 54,
+      "title": "La prohibició de comprar tabac de per vida als nascuts a partir del 2009, en vigor al Regne Unit",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/la-prohibicio-de-comprar-tabac-de-per-vida-als-nascuts-a-partir-del-2009-en-vigor-al-regne-unit/noticia/3447763/",
+      "published": "2027-01-01T17:07:55+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 55,
+      "title": "Commemoracions culturals del 2027: de l'escultura de Subirachs a l'arquitectura de Bohigas",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/commemoracions-culturals-del-2027-de-lescultura-de-subirachs-a-larquitectura-de-bohigas/noticia/3447764/",
+      "published": "2027-01-01T17:05:53+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445356/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/commemoracions-culturals-del-2027-de-lescultura-de-subirachs-a-larquitectura-de-bohigas/noticia/3447764/"
+      }
+    },
+    {
+      "page": 56,
+      "title": "El Primer Bany de l'Any Solidari a la platja de Sant Sebastià bat el rècord de participació",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-primer-bany-de-lany-solidari-a-la-platja-de-sant-sebastia-bat-el-record-de-participacio/noticia/3447779/",
+      "published": "2027-01-01T17:04:22+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445350/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/el-primer-bany-de-lany-solidari-a-la-platja-de-sant-sebastia-bat-el-record-de-participacio/noticia/3447779/"
+      }
+    },
+    {
+      "page": 57,
+      "title": "Zelenski retreu a Putin que mantingui els atacs malgrat les treves: “No vol la pau”",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/zelenski-putin-atacs-treves-ucraina-no-vol-pau/",
+      "published": "2027-01-01T16:56:24+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 58,
+      "title": "S’activa l’avís per vent a Barcelona i rodalia: cap de setmana ventós",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/medi-ambient/avis-ventcat-barcelona-i-rodalia/",
+      "published": "2027-01-01T16:40:40+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 59,
+      "title": "OFICIAL: Paolo Galbiati, nou entrenador del Barça de bàsquet, substitueix Sekulic",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/oficial-paolo-galbiati-nou-entrenador-barca-basquet-substitueix-sekulic/",
+      "published": "2027-01-01T16:36:36+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 60,
+      "title": "El futur de la civilització està en joc",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/futur-civilitzacio-joc_129_5957902.html",
+      "published": "2027-01-01T16:00:38+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 61,
+      "title": "Defensa de l’esnob",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/defensa-esnob-gregorio-luri_129_5957035.html",
+      "published": "2027-01-01T16:00:36+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 62,
+      "title": "De l’anonimat al derbi: el perico de Gavà que té un germà al Barça",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/rcd-espanyol/l-anonimat-derbi-perico-gava-germa-barca_130_5957843.html",
+      "published": "2027-01-01T16:00:35+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 63,
+      "title": "Lluitar (altre cop) pel que és evident",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/lluitar-nou-evident-ferran-requejo_129_5951143.html",
+      "published": "2027-01-01T16:00:35+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 64,
+      "title": "Els deures de l’any",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/deures-l-any_129_5957838.html",
+      "published": "2027-01-01T16:00:34+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 65,
+      "title": "Galbiati agafa el comandament al Barça, però no s'asseurà a la banqueta contra el Baskonia",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/galbiati-agafa-el-comandament-al-barca-pero-no-podra-seure-a-la-banqueta-contra-el-baskonia/noticia/3447775/",
+      "published": "2027-01-01T14:50:54+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 66,
+      "title": "Hansi Flick confirma que Joan Garcia i Lamine Yamal jugaran el derbi",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/hansi-flick-confirma-joan-garcia-lamine-yamal-jugaran-derbi/",
+      "published": "2027-01-01T14:26:45+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 67,
+      "title": "El més ridícul de Cristina Pedroche no ha sigut el vestit",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/media/ridicul-pedroche-ja-no-vestit_129_5958437.html",
+      "published": "2027-01-01T14:17:48+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 68,
+      "title": "betevé notícies migdia",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/btv-noticies-migdia/beteve-noticies-migdia-810/",
+      "published": "2027-01-01T13:55:00+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 69,
+      "title": "Avís carabassa per ventades fins a 100 quilòmetres per hora al País Valencià i de més de 90 al Principat",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/avis-carabassa-vent-pais-valencia-gener-2027/",
+      "published": "2027-01-01T13:31:02+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 70,
+      "title": "Flick alinearà Lamine Yamal i Joan Garcia al derbi contra l'Espanyol",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/eric-garcia-dubte-per-al-derbi-despres-de-tres-dies-sense-entrenar-se/noticia/3447768/",
+      "published": "2027-01-01T13:07:43+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 71,
+      "title": "L’edat legal de jubilació puja als 67 anys a partir d’aquest divendres",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/economia/mercat-laboral/l-edat-legal-jubilacio-puja-als-67-anys-partir-d-aquest-divendres_1_5957904.html",
+      "published": "2027-01-01T13:00:26+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 72,
+      "title": "Unes 3.800 neules guarneixen l’església d’Ariany per reivindicar la tradició mallorquina",
+      "source": "VilaWeb",
+      "articleUrl": "https://www.vilaweb.cat/noticies/neules-esglesia-ariany-tradicio-nadal-mallorca/",
+      "published": "2027-01-01T12:54:06+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 73,
+      "title": "Aleksander Sekulic, destituït com a entrenador del Barça de bàsquet",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/esports/aleksander-sekulic-destituit-entrenador-barca-basquet/",
+      "published": "2027-01-01T12:44:57+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 74,
+      "title": "Després de 6 anys, el Regne Unit torna a l'Erasmus+",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/despres-de-6-anys-el-regne-unit-torna-a-lerasmus/noticia/3446606/",
+      "published": "2027-01-01T12:37:20+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445389/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/despres-de-6-anys-el-regne-unit-torna-a-lerasmus/noticia/3446606/"
+      }
+    },
+    {
+      "page": 75,
+      "title": "És oficial: el Barça fa fora Sekulic i s’encomana a Galbiati",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/barca/barca-relleu-entrenador-basquet_1_5957864.html",
+      "published": "2027-01-01T12:30:33+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 76,
+      "title": "Raúl Castro apel·la a la unitat de Cuba després de l'atac dels EUA i Trump li recomana que marxi",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/raul-castro-apella-a-la-unitat-de-cuba-despres-de-latac-dels-eua-i-trump-li-recomana-que-marxi/noticia/3447752/",
+      "published": "2027-01-01T12:24:31+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445355/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/raul-castro-apella-a-la-unitat-de-cuba-despres-de-latac-dels-eua-i-trump-li-recomana-que-marxi/noticia/3447752/"
+      }
+    },
+    {
+      "page": 77,
+      "title": "La nova Rambla s’estrenarà amb un espectacle nocturn de focs, llums i música al febrer",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/estrena-rambla-espectacle-focs-llums-musica-febrer/",
+      "published": "2027-01-01T12:06:14+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 78,
+      "title": "Enamorar-se d’un amic gai i el dret dels homes a la vulnerabilitat sexual",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/podcasts/embolicades/enamorar-d-amic-gai-dret-dels-homes-vulnerabilitat-sexual_1_5957095.html",
+      "published": "2027-01-01T12:00:39+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 79,
+      "title": "Més de seixanta detinguts la nit de Cap d’Any, 22 per violència de gènere i a la llar",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/successos/mes-seixanta-persones-detingudes-nit-cap-d-any-22-delictes-violencia-genere-llar_1_5958389.html",
+      "published": "2027-01-01T11:51:25+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 80,
+      "title": "25 anys de l’euro: com la moneda única ens ha fet diferents",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/economia/25-anys-euro-moneda-unica-diferencies/",
+      "published": "2027-01-01T11:38:21+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 81,
+      "title": "La Lila és el primer nadó de l’any 2027 a Barcelona i ha nascut al Vall d’Hebron a les 0.54 h",
+      "source": "betevé",
+      "articleUrl": "https://beteve.cat/societat/lila-primer-nado-any-2027-barcelona-nascuda-vall-hebron/",
+      "published": "2027-01-01T11:29:36+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 82,
+      "title": "“Una massacre”: Israel mata 19 palestins a Gaza en les primeres hores del 2027",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/massacre-israel-mata-13-palestins-gaza-primeres-hores-2027_1_5958366.html",
+      "published": "2027-01-01T11:17:54+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 83,
+      "title": "El primer nadó de l'any 2027 és de Badalona i es diu Lucas",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/el-primer-nado-de-lany-2027-es-de-badalona-i-es-diu-lucas/noticia/3447754/",
+      "published": "2027-01-01T11:01:56+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 84,
+      "title": "El primer nadó del 2027 es diu Lucas i és de Badalona",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/nado-l-any-2027-diu-lucas_1_5958369.html",
+      "published": "2027-01-01T10:34:12+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 85,
+      "title": "El Gran Germà de l’Afganistan: un líder a qui els afganesos no han vist mai",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/afganistan/gran-germa-l-afganistan-lider-afganesos-no-han-vist-mai_129_5957270.html",
+      "published": "2027-01-01T10:00:04+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 86,
+      "title": "Pedroche i el ‘destape’ que mai descansa",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/pedroche-destape-mai-descansa_129_5958348.html",
+      "published": "2027-01-01T09:55:56+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 87,
+      "title": "Cuba admet que fabricava drons a la base atacada pels EUA, però amb funció “defensiva”",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/america/trump-castro-crec-marxaran-cuba_1_5958313.html",
+      "published": "2027-01-01T09:04:27+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 88,
+      "title": "Qui és qui a Cuba? L’hidra de mil caps que desconcerta Washington",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/america/cuba-l-hidra-mil-caps-desconcerta-washington_1_5958127.html",
+      "published": "2027-01-01T08:00:34+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 89,
+      "title": "El votant ‘fatxapobre’ apuntala l’auge de l’extrema dreta",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/politica/votant-fatxapobre-apuntala-l-auge-l-extrema-dreta_129_5957966.html",
+      "published": "2027-01-01T08:00:34+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 90,
+      "title": "L’exèrcit cubà, de ser temut a lluitar per aconseguir combustible",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/internacional/america/l-exercit-cuba-temut-lluitar-aconseguir-combustible_1_5957828.html",
+      "published": "2027-01-01T08:00:33+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 91,
+      "title": "Totes les persones grans s’haurien de fer una prova de deteriorament cognitiu?",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/societat/salut/totes-persones-grans-s-haurien-prova-deteriorament-cognitiu_1_5956434.html",
+      "published": "2027-01-01T08:00:33+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 92,
+      "title": "Els 5 cotxes elèctrics assequibles més esperats del 2027",
+      "source": "ARA",
+      "articleUrl": "https://motor.ara.cat/novetats/5-cotxes-electrics-assequibles-mes-esperats-2027_1_5957956.html",
+      "published": "2027-01-01T08:00:32+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 93,
+      "title": "Timor, el calendari de 150 euros que combat el consumisme",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/timor-calendari-150-euros-combat-consumisme_130_5944068.html",
+      "published": "2027-01-01T08:00:31+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 94,
+      "title": "L’ara o mai del Barça",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/esports/barca/ara-mai-barca-2027_1_5956391.html",
+      "published": "2027-01-01T07:45:15+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 95,
+      "title": "Euro: 25 anys de llums i ombres",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/euro-25-anys-de-llums-i-ombres/noticia/3447632/",
+      "published": "2027-01-01T07:37:08+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other",
+      "video": {
+        "url": "https://www.3cat.cat/3cat/video/6445342/embed/",
+        "source": "3CatInfo",
+        "articleUrl": "https://www.3cat.cat/3catinfo/euro-25-anys-de-llums-i-ombres/noticia/3447632/"
+      }
+    },
+    {
+      "page": 96,
+      "title": "Cap a on va el món del 2027 (i per què enyorarem el trist 2026)",
+      "source": "3CatInfo",
+      "articleUrl": "https://www.3cat.cat/3catinfo/cap-a-on-va-el-mon-del-2027-i-per-que-enyorarem-el-trist-2026/noticia/3445718/",
+      "published": "2027-01-01T07:36:41+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 97,
+      "title": "Una casa feta de peces: una escala amable amb l’entorn",
+      "source": "ARA",
+      "articleUrl": "https://diumenge.ara.cat/diumenge/casa-feta-peces-escala-amable-l-entorn_130_5956223.html",
+      "published": "2027-01-01T07:00:44+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 98,
+      "title": "El nou americà",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/opinio/nou-america-ignasi-aragay_129_5956151.html",
+      "published": "2027-01-01T07:00:44+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    },
+    {
+      "page": 99,
+      "title": "Unes campanades marcades pels mals presagis de La 1 i el fiasco de Pedroche i Chicote a Antena 3",
+      "source": "ARA",
+      "articleUrl": "https://www.ara.cat/media/campanades-marcades-pels-mals-presagis-la1-fiasco-pedroche-chicote-antena-3_1_5958256.html",
+      "published": "2027-01-01T03:13:55+01:00",
+      "priority": "3 · Altres notícies",
+      "tone": "other"
+    }
+  ]
+}
